@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Admin | SHOP.CO</title>
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <script type="module" src="/src/js/admin.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="admin-header">
+      <div class="container admin-header__inner">
+        <a class="admin-header__brand" href="./">SHOP.CO <span>Admin</span></a>
+        <div class="admin-header__actions">
+          <a class="admin-header__store" href="../">View Store <span aria-hidden="true">↗</span></a>
+          <button class="admin-button --quiet" type="button" data-logout hidden>Sign out</button>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1" class="container admin" data-admin>
+      <p class="admin__status" data-app-status role="status">Checking your session…</p>
+      <button class="admin-button --quiet" type="button" data-session-retry hidden>Try again</button>
+
+      <section class="admin-login" data-login hidden aria-labelledby="login-title">
+        <h1 id="login-title">Admin sign in</h1>
+        <form data-login-form>
+          <label class="admin-field">Email
+            <input type="email" name="email" autocomplete="username" required maxlength="254">
+          </label>
+          <label class="admin-field">Password
+            <input type="password" name="password" autocomplete="current-password" required maxlength="256">
+          </label>
+          <p class="admin-message" role="alert" data-login-error></p>
+          <button class="admin-button" type="submit">Sign in</button>
+        </form>
+      </section>
+
+      <section class="admin-dashboard" data-dashboard hidden aria-labelledby="admin-title">
+        <div class="admin-dashboard__header">
+          <h1 id="admin-title" tabindex="-1" data-dashboard-title>Orders</h1>
+          <p class="admin-dashboard__user" data-admin-email></p>
+        </div>
+        <nav class="admin-tabs" aria-label="Admin sections">
+          <button type="button" data-view="orders" aria-current="page">Orders</button>
+          <button type="button" data-view="products">Products</button>
+          <button type="button" data-view="contacts">Messages</button>
+          <button type="button" data-view="subscribers">Subscribers</button>
+        </nav>
+        <section class="admin-panel" data-orders aria-label="Order list">
+          <div class="admin-panel__bar">
+            <div class="admin-field --inline">
+              <span id="admin-filter-label">Status</span>
+              <select data-status-filter aria-labelledby="admin-filter-label">
+                <option value="">All statuses</option>
+                <option value="placed">New</option>
+                <option value="processing">Processing</option>
+                <option value="shipped">Shipped</option>
+                <option value="delivered">Delivered</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th scope="col">Order</th><th scope="col">Customer</th><th scope="col" class="--wide">Date</th><th scope="col" class="--wide">Total</th><th scope="col">Status</th></tr></thead>
+              <tbody data-order-rows></tbody>
+            </table>
+          </div>
+          <p class="admin-panel__empty" data-orders-message role="status"></p>
+          <nav class="admin-pagination" aria-label="Order pages" data-pagination hidden>
+            <button class="admin-button --quiet" type="button" data-prev>Previous</button>
+            <span data-page></span>
+            <button class="admin-button --quiet" type="button" data-next>Next</button>
+          </nav>
+        </section>
+        <section class="admin-panel" data-products hidden aria-label="Product list">
+          <div class="admin-panel__bar">
+            <button class="admin-button" type="button" data-create-product>Add product</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th scope="col">Product</th><th scope="col" class="--wide">Category</th><th scope="col">Price</th><th scope="col">In stock</th></tr></thead>
+              <tbody data-product-rows></tbody>
+            </table>
+          </div>
+          <p class="admin-panel__empty" data-products-message role="status"></p>
+        </section>
+        <section class="admin-panel" data-contacts hidden aria-label="Contact requests">
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th scope="col">Customer</th><th scope="col">Topic</th><th scope="col" class="--wide">Received</th></tr></thead>
+              <tbody data-contact-rows></tbody>
+            </table>
+          </div>
+          <p class="admin-panel__empty" role="status"></p>
+          <nav class="admin-pagination" aria-label="Message pages" data-contact-pagination hidden>
+            <button class="admin-button --quiet" type="button" data-contact-prev>Previous</button>
+            <span data-contact-page></span>
+            <button class="admin-button --quiet" type="button" data-contact-next>Next</button>
+          </nav>
+        </section>
+        <section class="admin-panel" data-subscribers hidden aria-label="Newsletter subscribers">
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr><th scope="col">Email address</th><th scope="col">Subscribed</th></tr>
+              </thead>
+              <tbody data-subscriber-rows></tbody>
+            </table>
+          </div>
+          <p class="admin-panel__empty" role="status"></p>
+          <nav class="admin-pagination" aria-label="Subscriber pages" data-subscriber-pagination hidden>
+            <button class="admin-button --quiet" type="button" data-subscriber-prev>Previous</button>
+            <span data-subscriber-page></span>
+            <button class="admin-button --quiet" type="button" data-subscriber-next>Next</button>
+          </nav>
+        </section>
+      </section>
+    </main>
+
+    <dialog class="admin-dialog" aria-labelledby="editor-title">
+      <div class="admin-dialog__surface">
+        <div class="admin-dialog__header">
+          <h2 id="editor-title" data-editor-title></h2>
+          <form method="dialog">
+            <button class="admin-dialog__close" type="submit" data-close-editor aria-label="Close">
+              <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </form>
+        </div>
+        <p class="admin-message" data-editor-status role="status"></p>
+        <div data-editor-content></div>
+      </div>
+    </dialog>
+
+    <template id="admin-order">
+      <div class="admin-order">
+        <div class="admin-detail-grid">
+          <div><span class="admin-detail-grid__label">Customer</span><p data-order-field="customerName"></p></div>
+          <div><span class="admin-detail-grid__label">Email</span><p data-order-field="email"></p></div>
+          <div><span class="admin-detail-grid__label">Phone</span><p data-order-field="phone"></p></div>
+          <div><span class="admin-detail-grid__label">Placed</span><p data-order-field="date"></p></div>
+          <div class="--full"><span class="admin-detail-grid__label">Delivery address</span><p data-order-field="deliveryAddress"></p></div>
+          <div><span class="admin-detail-grid__label">Payment</span><p>Pay on delivery</p></div>
+          <div><span class="admin-detail-grid__label">Order status</span><p data-order-field="status"></p></div>
+        </div>
+        <section class="admin-editor-section">
+          <h3>Items</h3>
+          <ul class="admin-order__items" data-order-items></ul>
+          <div class="admin-order__amounts">
+            <p><span>Subtotal</span><strong data-order-field="subtotal"></strong></p>
+            <p data-promo-line><span>Discount <span data-order-field="promo"></span></span><strong data-order-field="discount"></strong></p>
+            <p><span>Delivery</span><strong data-order-field="delivery"></strong></p>
+            <p class="--total"><span>Total</span><strong data-order-field="total"></strong></p>
+          </div>
+        </section>
+        <form class="admin-editor-section" data-order-status-form>
+          <div class="admin-field">
+            <span id="admin-order-status-label">New status</span>
+            <select name="status" aria-labelledby="admin-order-status-label" required></select>
+          </div>
+          <p class="admin-message" data-cancel-note hidden>Cancelling returns the items to stock.</p>
+          <p class="admin-message" role="status" data-save-status></p>
+          <button class="admin-button" type="submit">Save status</button>
+        </form>
+      </div>
+    </template>
+
+    <template id="admin-product">
+      <div>
+        <form class="admin-editor-section" data-product-form>
+          <h3>Product details</h3>
+          <div class="admin-fields">
+            <label class="admin-field --full">Name <input name="name" required maxlength="150"></label>
+            <label class="admin-field --full">Description <textarea name="description" required maxlength="2000" rows="4"></textarea></label>
+            <div class="admin-field">
+              <span id="admin-category-label">Category</span>
+              <select name="section" aria-labelledby="admin-category-label" required></select>
+            </div>
+            <div class="admin-field">
+              <span id="admin-type-label">Type</span>
+              <select name="type" aria-labelledby="admin-type-label" required></select>
+            </div>
+            <label class="admin-field">Price, ₽ <input name="price" type="number" step="1" min="1" max="2147483647" required></label>
+            <label class="admin-field">Original price, ₽ <input name="oldPrice" type="number" step="1" min="2" max="2147483647"></label>
+          </div>
+          <section class="admin-editor-section">
+            <h3>Colours, sizes &amp; photos</h3>
+            <p class="admin-message">Select the colours to sell, add their sizes and stock, and upload photos for each colour.</p>
+            <div class="admin-color-choices" data-color-choices></div>
+            <div class="admin-color-groups" data-color-groups></div>
+          </section>
+          <div class="admin-product-actions">
+            <p class="admin-message" role="status" data-save-status></p>
+            <button class="admin-button" type="submit">Save product</button>
+            <button class="admin-button --quiet --danger" type="button" data-delete-product hidden>Delete product</button>
+          </div>
+        </form>
+      </div>
+    </template>
+    <template id="admin-color-group">
+      <section class="admin-color-group">
+        <h4 data-color-heading></h4>
+        <fieldset class="admin-size-grid">
+          <legend>Available sizes and stock</legend>
+          <div data-size-rows></div>
+        </fieldset>
+        <div class="admin-photo-editor">
+          <h5>Gallery</h5>
+          <p class="admin-message">The first photo is the catalog cover. Up to 6 photos per colour.</p>
+          <div class="admin-photo-grid" data-photos></div>
+          <label class="admin-photo-editor__upload">
+            <span class="admin-button --quiet">Add photos</span>
+            <span>JPEG, PNG or WebP</span>
+            <input type="file" accept="image/jpeg,image/png,image/webp" multiple data-upload-photos>
+          </label>
+          <p class="admin-message" role="status" data-photo-status></p>
+        </div>
+      </section>
+    </template>
+    <template id="admin-contact">
+      <section>
+        <div class="admin-detail-grid">
+          <div><span class="admin-detail-grid__label">Name</span><p data-contact-field="customerName"></p></div>
+          <div><span class="admin-detail-grid__label">Email</span><p data-contact-field="email"></p></div>
+          <div><span class="admin-detail-grid__label">Topic</span><p data-contact-field="topic"></p></div>
+          <div><span class="admin-detail-grid__label">Received</span><p data-contact-field="date"></p></div>
+          <div class="--full"><span class="admin-detail-grid__label">Order number</span><p data-contact-field="orderNumber"></p></div>
+        </div>
+        <section class="admin-editor-section">
+          <h3>Message</h3>
+          <p class="admin-contact-message" data-contact-field="message"></p>
+          <span class="admin-detail-grid__label">Reference</span>
+          <p class="admin-contact-reference" data-contact-field="id"></p>
+        </section>
+      </section>
+    </template>
+    <template id="admin-select">
+      <div class="admin-select">
+        <button class="admin-select__trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false">
+          <span data-select-value></span>
+          <svg width="16" height="16" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+        </button>
+        <div class="admin-select__menu" role="listbox" hidden></div>
+      </div>
+    </template>
+    <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true">
+      <symbol id="icon-close" viewBox="0 0 20 20">
+        <path d="M16.2883 14.9617C16.4644 15.1378 16.5633 15.3767 16.5633 15.6258C16.5633 15.8749 16.4644 16.1137 16.2883 16.2898C16.1122 16.466 15.8733 16.5649 15.6242 16.5649C15.3751 16.5649 15.1363 16.466 14.9602 16.2898L10 11.3281L5.03828 16.2883C4.86216 16.4644 4.62329 16.5633 4.37422 16.5633C4.12515 16.5633 3.88628 16.4644 3.71016 16.2883C3.53404 16.1122 3.43509 15.8733 3.43509 15.6242C3.43509 15.3751 3.53404 15.1363 3.71016 14.9602L8.67187 10L3.71172 5.03828C3.5356 4.86216 3.43666 4.62329 3.43666 4.37422C3.43666 4.12515 3.5356 3.88628 3.71172 3.71016C3.88784 3.53404 4.12671 3.43509 4.37578 3.43509C4.62485 3.43509 4.86372 3.53404 5.03984 3.71016L10 8.67187L14.9617 3.70938C15.1378 3.53325 15.3767 3.43431 15.6258 3.43431C15.8749 3.43431 16.1137 3.53325 16.2898 3.70938C16.466 3.8855 16.5649 4.12437 16.5649 4.37344C16.5649 4.62251 16.466 4.86138 16.2898 5.0375L11.3281 10L16.2883 14.9617Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-chevron" viewBox="0 0 16 16"><path d="M13.5306 6.53063L8.53063 11.5306C8.46095 11.6005 8.37816 11.656 8.28699 11.6939C8.19583 11.7317 8.09809 11.7512 7.99938 11.7512C7.90067 11.7512 7.80293 11.7317 7.71176 11.6939C7.6206 11.656 7.53781 11.6005 7.46813 11.5306L2.46813 6.53063C2.32723 6.38973 2.24808 6.19864 2.24808 5.99938C2.24808 5.80012 2.32723 5.60902 2.46813 5.46813C2.60902 5.32723 2.80012 5.24808 2.99938 5.24808C3.19864 5.24808 3.38973 5.32723 3.53063 5.46813L8 9.9375L12.4694 5.4675C12.6103 5.32661 12.8014 5.24745 13.0006 5.24745C13.1999 5.24745 13.391 5.32661 13.5319 5.4675C13.6728 5.6084 13.7519 5.7995 13.7519 5.99875C13.7519 6.19801 13.6728 6.38911 13.5319 6.53L13.5306 6.53063Z" fill="currentColor"/></symbol>
+    </svg>
+  </body>
+</html>

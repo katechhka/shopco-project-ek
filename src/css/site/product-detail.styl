@@ -1,0 +1,341 @@
+:root
+  --color-review-star: #e5a500
+
+.product-detail
+  &__crumbs
+    padding-bottom 20px
+    +min(tabletLarge)
+      padding-bottom 36px
+  &__overview
+    display grid
+    gap 24px
+    +min(mobile)
+      grid-template-columns minmax(0, 1fr) minmax(0, 1fr)
+      align-items start
+    +min(tabletLarge)
+      gap 40px
+      grid-template-columns minmax(0, 610fr) minmax(0, 590fr)
+  &__summary
+    min-width 0
+    +min(tabletLarge)
+      padding-top 6px
+  &__title.h1
+    font-size clamp(23px, 6.15vw, 29px)
+    line-height 1.12
+    letter-spacing -.45px
+    overflow-wrap anywhere
+    +min(mobile)
+      font-size clamp(27px, 3vw, 40px)
+      letter-spacing -.75px
+  &__prices
+    margin-top 11px
+    font-size 24px
+    line-height 32px
+    +min(tabletLarge)
+      margin-top 16px
+      font-size 32px
+      line-height 42px
+    del
+      font-size inherit
+  &__description
+    margin 14px 0 16px
+    +min(tabletLarge)
+      margin 12px 0 18px
+  &__button.btn
+    min-height 44px
+    padding 10px 16px
+    border 1px solid transparent
+    font inherit
+    font-size 14px
+    cursor pointer
+    &.--outline
+      border-color var(--color-line)
+    &:hover
+      transform none
+      &::after
+        display none
+    &:disabled
+      opacity .5
+      cursor default
+    +min(tabletLarge)
+      min-height 50px
+      padding-inline 24px
+  &__related
+    margin-top var(--section-space)
+    .section-title
+      text-wrap balance
+    .product-card__media
+      background var(--color-catalog-media)
+      border-radius 14px
+      +min(tabletLarge)
+        border-radius 20px
+
+.product-gallery
+  display grid
+  gap 12px
+  min-width 0
+  &.--has-thumbnails
+    +min(tabletLarge)
+      grid-template-columns minmax(0, 152fr) minmax(0, 444fr)
+      gap 14px
+      .product-gallery__main
+        grid-column 2
+        grid-row 1
+  &__main, &__thumbs button
+    overflow hidden
+    display block
+    border-radius 20px
+    background var(--photo-background, var(--color-catalog-media))
+  &__main
+    aspect-ratio 358 / 290
+    +min(tabletLarge)
+      aspect-ratio 444 / 530
+  &__thumbs
+    display grid
+    gap 12px
+    grid-template-columns repeat(3, minmax(0, 1fr))
+    &[hidden]
+      display none
+    +min(tabletLarge)
+      grid-column 1
+      grid-row 1
+      grid-template-columns minmax(0, 1fr)
+      grid-template-rows repeat(3, minmax(0, 1fr))
+      gap 14px
+    button
+      position relative
+      min-width 0
+      padding 0
+      border 1px solid transparent
+      aspect-ratio 111 / 106
+      cursor pointer
+      &[aria-pressed='true']
+        border-color var(--color-ink)
+      +min(tabletLarge)
+        aspect-ratio auto
+    picture
+      position absolute
+      inset 0
+  img
+    display block
+    width 100%
+    height 100%
+    object-fit contain
+
+.product-options
+  fieldset
+    display block
+    position relative
+    min-width 0
+    margin 0
+    padding 42px 0 20px
+    border 0
+    border-top 1px solid var(--color-line)
+    +min(tabletLarge)
+      padding-top 46px
+  legend
+    position absolute
+    top 17px
+    padding 0
+    font-size 14px
+    color var(--color-muted)
+    +min(tabletLarge)
+      font-size 16px
+  &__choices
+    display flex
+    flex-wrap wrap
+    gap 8px
+    +min(tabletLarge)
+      gap 12px
+  &__color, &__size, &__quantity button
+    min-height 40px
+    border 0
+    font inherit
+    cursor pointer
+  &__color
+    display grid
+    place-items center
+    width 40px
+    height 40px
+    padding 0
+    border 1px solid var(--color-line)
+    border-radius 50%
+    background var(--swatch)
+    &[aria-current='page']
+      outline 1px solid var(--color-ink)
+      outline-offset 2px
+      &::after
+        content ''
+        box-sizing content-box
+        display block
+        width 12px
+        height 6px
+        transform translateY(-2px) rotate(-45deg)
+        border-left 2px solid var(--color-ink)
+        border-bottom 2px solid var(--color-ink)
+        filter drop-shadow(0 0 1px var(--color-paper))
+    &:focus-visible
+      outline 3px solid var(--color-ink)
+      outline-offset 3px
+  &__size
+    min-height 38px
+    padding 6px clamp(11px, 3vw, 20px)
+    border-radius 62px
+    color var(--color-muted)
+    background var(--color-footer)
+    font-size 13px
+    &[aria-pressed='true']
+      color var(--color-paper)
+      background var(--color-ink)
+    &:disabled
+      text-decoration line-through
+      cursor default
+      opacity .6
+    +min(tabletLarge)
+      min-height 46px
+      font-size 16px
+  &__note
+    margin 8px 0 0
+    color var(--color-muted)
+    font-size 13px
+    overflow-wrap anywhere
+  &__actions
+    display grid
+    grid-template-columns minmax(100px, 31%) minmax(0, 1fr)
+    align-items stretch
+    gap 12px
+    padding-top 22px
+    border-top 1px solid var(--color-line)
+    +min(tabletLarge)
+      grid-template-columns minmax(100px, 29%) minmax(0, 1fr)
+      gap 20px
+      padding-top 24px
+  &__quantity
+    display grid
+    grid-template-columns 1fr auto 1fr
+    gap 3px
+    align-items center
+    border-radius 62px
+    background var(--color-footer)
+    output
+      min-width 1.4em
+      text-align center
+    button
+      padding 0
+      border-radius 50%
+      background transparent
+      color var(--color-ink)
+      font-size 23px
+      &:disabled
+        opacity .45
+        cursor default
+
+.product-info
+  margin-top var(--section-space)
+  &__tabs
+    display grid
+    grid-template-columns 1fr auto 1fr
+    gap 8px
+    border-bottom 1px solid var(--color-line)
+    +min(mobile)
+      grid-template-columns repeat(3, minmax(0, 1fr))
+    button
+      min-height 42px
+      padding 6px 0 9px
+      border 0
+      border-bottom 2px solid transparent
+      background transparent
+      color var(--color-muted)
+      text-align center
+      font inherit
+      font-size clamp(13px, 4vw, 16px)
+      cursor pointer
+      &[aria-selected='true']
+        border-color var(--color-ink)
+        font-weight 500
+        color var(--color-ink)
+      &:focus-visible
+        outline-offset -4px
+      +min(tabletLarge)
+        min-height 54px
+        font-size 20px
+  &__panel
+    padding-top 20px
+    +min(tabletLarge)
+      padding-top 24px
+    h2
+      margin 0
+      font-size 20px
+      line-height 1.25
+      +min(tabletLarge)
+        font-size 24px
+    > p
+      color var(--color-muted)
+  &__specs
+    display grid
+    gap 10px
+    padding 0
+    list-style none
+    strong
+      display inline-block
+      min-width 76px
+  &__size-guide
+    max-width 590px
+    margin-top 20px
+    table
+      width 100%
+      border-collapse collapse
+      font-size 14px
+      caption
+        padding 8px 0
+        text-align start
+        font-weight 700
+      th, td
+        padding 8px 4px
+        border-bottom 1px solid var(--color-line)
+        text-align center
+
+.product-faq
+  &__item
+    border-bottom 1px solid var(--color-line)
+    h3
+      margin 0
+      font-size inherit
+  &__question
+    display flex
+    align-items baseline
+    gap 8px
+    width 100%
+    padding 14px 0
+    border 0
+    background transparent
+    color var(--color-ink)
+    text-align start
+    font inherit
+    font-weight 600
+    cursor pointer
+    &::before
+      content ''
+      flex none
+      border-block 5px solid transparent
+      border-inline-start 8px solid currentColor
+      @media (prefers-reduced-motion: no-preference)
+        transition transform .32s ease
+    &[aria-expanded='true']::before
+      transform rotate(90deg)
+    &:focus-visible
+      outline-offset -2px
+  &__answer
+    display grid
+    grid-template-rows 1fr
+    @media (prefers-reduced-motion: no-preference)
+      transition grid-template-rows .32s ease
+    &[inert]
+      grid-template-rows 0fr
+  &__body
+    min-height 0
+    overflow hidden
+    p
+      margin 0 0 14px
+      color var(--color-muted)
+

@@ -1,0 +1,113 @@
+.hero
+  background var(--color-hero)
+  overflow hidden
+  &__inner
+    +min(tabletLarge)
+      display grid
+      grid-template-columns 1fr 1fr
+      min-height 663px
+  &__content
+    padding-top 36px
+    position relative
+    z-index 1
+    +min(tabletLarge)
+      padding 96px 0 112px
+  &__title
+    max-width 600px
+  &__description
+    max-width 550px
+    margin 12px 0 16px
+    +min(tabletLarge)
+      margin 24px 0 32px
+  &__button
+    width 100%
+    +min(mobile)
+      width 210px
+  &__stats
+    display flex
+    justify-content center
+    flex-wrap wrap
+    row-gap 10px
+    margin-top 20px
+    +min(tabletLarge)
+      flex-wrap nowrap
+      justify-content flex-start
+      margin-top 48px
+    &-item
+      display flex
+      flex-direction column
+      padding 0 26px
+      &:nth-child(2)
+        border-left 1px solid var(--color-line)
+      &:last-child
+        flex-basis 100%
+        text-align center
+        +min(mobile)
+          flex-basis auto
+          border-left 1px solid var(--color-line)
+      +min(tabletLarge)
+        padding 0 32px
+        white-space nowrap
+        &:first-child
+          padding-left 0
+    &-value
+      font-size 24px
+      line-height 32px
+      font-weight 700
+      +min(tabletLarge)
+        font-size 40px
+        line-height 48px
+    &-label
+      font-size 12px
+      line-height 22px
+      color var(--color-muted)
+      +min(tabletLarge)
+        font-size 16px
+  &__media
+    position relative
+    height 448px
+    margin -8px -16px 0
+    overflow hidden
+    +min(mobile)
+      max-width 650px
+      margin 20px auto 0
+    +min(tabletLarge)
+      height auto
+      min-height 663px
+      max-width none
+      margin 0 -40px 0 0
+  &__image
+    display block
+    width 120%
+    margin-left -10%
+    height 100%
+    object-fit cover
+    object-position center 10%
+    +min(tabletLarge)
+      position absolute
+      inset 0
+      width 100%
+      margin-left 0
+      object-position center 12%
+  &__star
+    position absolute
+    &.--large
+      width 76px
+      height 76px
+      top 28px
+      right 24px
+      +min(tabletLarge)
+        width 104px
+        height 104px
+        top 86px
+        right 20px
+    &.--small
+      width 44px
+      height 44px
+      top 126px
+      left 28px
+      +min(tabletLarge)
+        width 56px
+        height 56px
+        top 297px
+        left 12px

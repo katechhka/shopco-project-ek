@@ -1,0 +1,110 @@
+:root
+  --color-verified: #01ab31
+
+.reviews
+  overflow hidden
+  padding-block var(--section-space)
+  &__heading
+    display flex
+    align-items flex-end
+    justify-content space-between
+    gap 16px
+    margin-bottom 24px
+    +min(tabletLarge)
+      margin-bottom 40px
+  &__title.section-title
+    text-align left
+    margin 0
+    font-size 28px
+    min-width 0
+    overflow-wrap anywhere
+    +min(mobile)
+      font-size 40px
+    +min(tabletLarge)
+      font-size 48px
+  &__controls
+    display flex
+    flex-shrink 0
+    gap 4px
+  &__arrow
+    display grid
+    place-items center
+    width 36px
+    height 40px
+    border 0
+    padding 6px
+    background var(--color-paper)
+    color var(--color-ink)
+    cursor pointer
+    transition color .2s ease
+    @media (hover: hover)
+      &:hover:not(:disabled)
+        color var(--color-muted)
+    svg
+      width 24px
+      height 24px
+      transform rotate(-90deg)
+    &.--prev svg
+      transform rotate(90deg)
+    &:disabled
+      opacity .35
+      cursor default
+  &__slider
+    --swiper-wrapper-transition-timing-function: cubic-bezier(.4, 0, .2, 1)
+    overflow hidden
+    .swiper-wrapper
+      display flex
+      align-items stretch
+    &:not(.swiper-initialized) .reviews__card
+      flex 0 0 100%
+      +min(mobile)
+        flex-basis calc((100% - 20px) / 2)
+        margin-right 20px
+      +min(tabletLarge)
+        flex-basis calc((100% - 40px) / 3)
+  &__card
+    height auto
+    min-width 0
+    padding 24px
+    border 1px solid var(--color-line)
+    border-radius 20px
+    +min(tabletLarge)
+      padding 28px 32px
+      min-height 240px
+  &__stars
+    display block
+    width 118px
+    height 20px
+    margin-bottom 12px
+    +min(tabletLarge)
+      width 139px
+      height 24px
+      margin-bottom 14px
+  &__name
+    display flex
+    align-items center
+    gap 4px
+    margin 0 0 8px
+    font-size 16px
+    line-height 22px
+    font-weight 700
+    +min(tabletLarge)
+      font-size 20px
+      line-height 24px
+      margin-bottom 12px
+  &__verified
+    width 19px
+    height 19px
+    flex-shrink 0
+    +min(tabletLarge)
+      width 24px
+      height 24px
+  &__quote
+    margin 0
+    color var(--color-muted)
+    font-size 14px
+    line-height 20px
+    overflow-wrap anywhere
+    +min(tabletLarge)
+      font-size 16px
+      line-height 22px

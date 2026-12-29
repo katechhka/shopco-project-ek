@@ -1,0 +1,114 @@
+.checkout
+  &__status
+    margin 0 0 16px
+    color var(--color-muted)
+    &:empty
+      display none
+  &__details
+    display grid
+    gap 16px
+    min-width 0
+    +min(tabletLarge)
+      gap 20px
+  &__section, &__payment, &__confirmation
+    min-width 0
+    padding 19px
+    margin 0
+    border 1px solid var(--color-line)
+    border-radius 20px
+    +min(tabletLarge)
+      padding 23px
+  &__section legend, &__payment h2
+    font-size 20px
+    font-weight 700
+    line-height 28px
+    +min(tabletLarge)
+      font-size 24px
+      line-height 32px
+  &__section legend
+    float left
+    padding 0
+    margin-bottom 16px
+  &__fields
+    clear both
+    display grid
+    gap 14px
+    +min(tabletLarge)
+      grid-template-columns repeat(2, minmax(0, 1fr))
+  &__field
+    display grid
+    min-width 0
+    gap 6px
+    font-weight 500
+    &.--full
+      grid-column 1 / -1
+    input
+      --field-background: var(--color-footer)
+      width 100%
+      min-width 0
+      border 1px solid transparent
+      border-radius 24px
+      padding 11px 16px
+      background var(--color-footer)
+      color var(--color-ink)
+      font inherit
+      font-weight 400
+      &[aria-invalid='true']
+        border-color var(--color-cart-alert)
+  &__payment
+    h2
+      margin 0 0 6px
+    p
+      margin 0
+      color var(--color-muted)
+  &__items
+    margin 0 0 20px
+    padding 0
+    list-style none
+    border-bottom 1px solid var(--color-line)
+  &__item
+    display grid
+    grid-template-columns 56px minmax(0, 1fr)
+    gap 12px
+    align-items start
+    padding-bottom 12px
+    & + &
+      border-top 1px solid var(--color-line)
+      padding-top 12px
+    img
+      width 56px
+      height auto
+      aspect-ratio 1
+      object-fit cover
+      border-radius 8px
+      background var(--color-cart-image)
+    h3, p
+      margin 0
+      overflow-wrap anywhere
+    h3
+      font-size 16px
+      line-height 22px
+    p
+      font-size 14px
+      line-height 20px
+      color var(--color-muted)
+  &__error
+    margin 8px 0 0
+    font-size 14px
+    line-height 20px
+    &:empty
+      display none
+  &__summary .cart-summary__checkout
+    margin-top 8px
+  &__back
+    display table
+    margin 12px auto 0
+    color var(--color-ink)
+    font-size 14px
+  &__confirmation p
+    margin 0 0 12px
+    overflow-wrap anywhere
+    & + p
+      color var(--color-muted)
+  &__confirmation .btn
+    margin-top 8px

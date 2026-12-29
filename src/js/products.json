@@ -1,0 +1,614 @@
+[
+  {
+    "sku": "CS-001",
+    "name": "Gradient Graphic T-shirt",
+    "section": "casual",
+    "type": "t-shirt",
+    "price": 3490,
+    "description": "A straight-fit cotton tee with a colorful gradient print and a ribbed crew neck.",
+    "image": {
+      "file": "image-39-1352-1.png",
+      "alt": "White T-shirt with a rainbow gradient print",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-001-WHT-S",
+        "color": "wht",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "CS-001-WHT-M",
+        "color": "wht",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "CS-001-WHT-L",
+        "color": "wht",
+        "size": "L",
+        "stock": 17
+      },
+      {
+        "sku": "CS-001-WHT-XL",
+        "color": "wht",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "CS-001-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "CS-001-BLK-L",
+        "color": "blk",
+        "size": "L",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "sku": "CS-002",
+    "name": "Polo with Tipping Details",
+    "section": "casual",
+    "type": "polo",
+    "price": 4290,
+    "description": "A dusty rose polo with contrast tipping at the collar and a short button placket.",
+    "image": {
+      "file": "image-38-508-1.png",
+      "alt": "Dusty rose polo with contrast collar trim",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-002-PNK-XS",
+        "color": "pnk",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "CS-002-PNK-S",
+        "color": "pnk",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "CS-002-PNK-M",
+        "color": "pnk",
+        "size": "M",
+        "stock": 13
+      },
+      {
+        "sku": "CS-002-PNK-L",
+        "color": "pnk",
+        "size": "L",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "sku": "CS-003",
+    "name": "Black Striped T-shirt",
+    "section": "casual",
+    "type": "t-shirt",
+    "price": 2990,
+    "description": "A pinstriped crew-neck tee with contrasting black raglan sleeves.",
+    "image": {
+      "file": "catalog-striped-tshirt.png",
+      "alt": "White pinstriped T-shirt with black raglan sleeves",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-003-WHT-S",
+        "color": "wht",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "CS-003-WHT-M",
+        "color": "wht",
+        "size": "M",
+        "stock": 18
+      },
+      {
+        "sku": "CS-003-WHT-L",
+        "color": "wht",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "CS-003-WHT-XL",
+        "color": "wht",
+        "size": "XL",
+        "stock": 11
+      }
+    ],
+    "oldPrice": 3990
+  },
+  {
+    "sku": "CS-004",
+    "name": "Skinny Fit Jeans",
+    "section": "casual",
+    "type": "jeans",
+    "price": 5990,
+    "description": "Slim blue jeans with a close fit, a touch of stretch and five classic pockets.",
+    "image": {
+      "file": "home-image-15.png",
+      "alt": "Blue skinny-fit jeans",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-004-BLU-XS",
+        "color": "blu",
+        "size": "XS",
+        "stock": 12
+      },
+      {
+        "sku": "CS-004-BLU-S",
+        "color": "blu",
+        "size": "S",
+        "stock": 17
+      },
+      {
+        "sku": "CS-004-BLU-M",
+        "color": "blu",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "CS-004-BLU-L",
+        "color": "blu",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "CS-004-BLK-S",
+        "color": "blk",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "CS-004-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 17
+      }
+    ],
+    "oldPrice": 7490
+  },
+  {
+    "sku": "CS-005",
+    "name": "Checkered Shirt",
+    "section": "casual",
+    "type": "shirt",
+    "price": 4490,
+    "description": "A long-sleeved button-up in red and navy checks with an easy regular fit.",
+    "image": {
+      "file": "home-image-2.png",
+      "alt": "Red and navy checkered shirt",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-005-RED-S",
+        "color": "red",
+        "size": "S",
+        "stock": 14
+      },
+      {
+        "sku": "CS-005-RED-M",
+        "color": "red",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "CS-005-RED-L",
+        "color": "red",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "CS-005-RED-XL",
+        "color": "red",
+        "size": "XL",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "sku": "CS-006",
+    "name": "Sleeve Striped T-shirt",
+    "section": "casual",
+    "type": "t-shirt",
+    "price": 3490,
+    "description": "An orange pinstriped crew-neck tee with contrasting black sleeves.",
+    "image": {
+      "file": "home-image-7.png",
+      "alt": "Orange pinstriped T-shirt with black sleeves",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-006-ORG-S",
+        "color": "org",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "CS-006-ORG-M",
+        "color": "org",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "CS-006-ORG-L",
+        "color": "org",
+        "size": "L",
+        "stock": 7
+      }
+    ],
+    "oldPrice": 4990
+  },
+  {
+    "sku": "CS-007",
+    "name": "Vertical Striped Shirt",
+    "section": "casual",
+    "type": "shirt",
+    "price": 4790,
+    "description": "A green button-up with vertical stripes and a relaxed short-sleeve cut.",
+    "image": {
+      "file": "home-image-14.png",
+      "alt": "Green button-up shirt with vertical stripes",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-007-GRN-S",
+        "color": "grn",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "CS-007-GRN-M",
+        "color": "grn",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "sku": "CS-007-GRN-L",
+        "color": "grn",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "CS-007-GRN-XL",
+        "color": "grn",
+        "size": "XL",
+        "stock": 7
+      }
+    ],
+    "oldPrice": 5990
+  },
+  {
+    "sku": "CS-008",
+    "name": "Courage Graphic T-shirt",
+    "section": "casual",
+    "type": "t-shirt",
+    "price": 2990,
+    "description": "A soft crew-neck tee with a bold Courage graphic across the chest.",
+    "image": {
+      "file": "home-image-4.png",
+      "alt": "Orange T-shirt with a Courage graphic",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-008-ORG-XS",
+        "color": "org",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "CS-008-ORG-S",
+        "color": "org",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "CS-008-ORG-M",
+        "color": "org",
+        "size": "M",
+        "stock": 13
+      },
+      {
+        "sku": "CS-008-ORG-L",
+        "color": "org",
+        "size": "L",
+        "stock": 18
+      },
+      {
+        "sku": "CS-008-WHT-S",
+        "color": "wht",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "CS-008-WHT-L",
+        "color": "wht",
+        "size": "L",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "sku": "CS-009",
+    "name": "Loose Fit Bermuda Shorts",
+    "section": "casual",
+    "type": "shorts",
+    "price": 3490,
+    "description": "Relaxed denim Bermuda shorts with a straight leg and a knee-length cut.",
+    "image": {
+      "file": "home-image-16.png",
+      "alt": "Blue loose-fit denim Bermuda shorts",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-009-BLU-XS",
+        "color": "blu",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "CS-009-BLU-S",
+        "color": "blu",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "sku": "CS-009-BLU-M",
+        "color": "blu",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "CS-009-BLU-L",
+        "color": "blu",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "CS-009-BLU-XL",
+        "color": "blu",
+        "size": "XL",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "sku": "CS-010",
+    "name": "T-shirt with Tape Details",
+    "section": "casual",
+    "type": "t-shirt",
+    "price": 2990,
+    "description": "A black crew-neck T-shirt with printed tape along the sleeves.",
+    "image": {
+      "file": "home-image-1.png",
+      "alt": "Black T-shirt with printed sleeve tape",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-010-BLK-S",
+        "color": "blk",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "CS-010-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "CS-010-BLK-L",
+        "color": "blk",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "CS-010-BLK-XL",
+        "color": "blk",
+        "size": "XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "sku": "CS-011",
+    "name": "Faded Skinny Jeans",
+    "section": "casual",
+    "type": "jeans",
+    "price": 5490,
+    "description": "Black skinny-fit jeans with a faded wash.",
+    "image": {
+      "file": "home-image-19.png",
+      "alt": "Black faded skinny fit jeans",
+      "width": 1920,
+      "height": 2880
+    },
+    "variants": [
+      {
+        "sku": "CS-011-BLK-S",
+        "color": "blk",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "CS-011-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "CS-011-BLK-L",
+        "color": "blk",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "CS-011-BLK-XL",
+        "color": "blk",
+        "size": "XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "sku": "FM-001",
+    "name": "Charcoal Tailored Blazer",
+    "section": "formal",
+    "type": "blazer",
+    "price": 11990,
+    "description": "A charcoal two-button blazer with notched lapels and a tailored fit.",
+    "image": {
+      "file": "catalog-formal-blazer.webp",
+      "alt": "Charcoal two-button blazer with notched lapels",
+      "width": 720,
+      "height": 720
+    },
+    "variants": [
+      {
+        "sku": "FM-001-GRY-S",
+        "color": "gry",
+        "size": "S",
+        "stock": 18
+      },
+      {
+        "sku": "FM-001-GRY-M",
+        "color": "gry",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "FM-001-GRY-L",
+        "color": "gry",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "sku": "FM-001-GRY-XL",
+        "color": "gry",
+        "size": "XL",
+        "stock": 16
+      }
+    ]
+  },
+  {
+    "sku": "PT-001",
+    "name": "Midnight Satin Shirt",
+    "section": "party",
+    "type": "shirt",
+    "price": 5490,
+    "description": "A black satin button-up with a tonal jacquard pattern and a fluid drape.",
+    "image": {
+      "file": "catalog-party-shirt.webp",
+      "alt": "Black satin shirt with a tonal jacquard pattern",
+      "width": 720,
+      "height": 720
+    },
+    "variants": [
+      {
+        "sku": "PT-001-BLK-S",
+        "color": "blk",
+        "size": "S",
+        "stock": 16
+      },
+      {
+        "sku": "PT-001-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "PT-001-BLK-L",
+        "color": "blk",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "PT-001-BLK-XL",
+        "color": "blk",
+        "size": "XL",
+        "stock": 14
+      }
+    ]
+  },
+  {
+    "sku": "GY-001",
+    "name": "Cobalt Mesh Training Tee",
+    "section": "gym",
+    "type": "t-shirt",
+    "price": 3290,
+    "description": "A cobalt training tee with mesh panels and a lightweight, easy-moving fit.",
+    "image": {
+      "file": "catalog-gym-tshirt.webp",
+      "alt": "Cobalt-blue training T-shirt with breathable mesh panels",
+      "width": 720,
+      "height": 720
+    },
+    "variants": [
+      {
+        "sku": "GY-001-BLU-S",
+        "color": "blu",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "GY-001-BLU-M",
+        "color": "blu",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "GY-001-BLU-L",
+        "color": "blu",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "GY-001-BLU-XL",
+        "color": "blu",
+        "size": "XL",
+        "stock": 17
+      },
+      {
+        "sku": "GY-001-BLK-M",
+        "color": "blk",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "GY-001-BLK-XL",
+        "color": "blk",
+        "size": "XL",
+        "stock": 7
+      }
+    ]
+  }
+]

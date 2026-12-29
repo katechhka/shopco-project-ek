@@ -1,0 +1,47 @@
+.brands
+  background var(--color-ink)
+  color var(--color-paper)
+  &__inner
+    display flex
+    justify-content center
+    align-items center
+    flex-wrap wrap
+    gap 20px 24px
+    padding-top 36px
+    padding-bottom 36px
+    +min(tabletLarge)
+      justify-content space-between
+      flex-wrap nowrap
+      padding-top 42px
+      padding-bottom 42px
+  &__logo
+    display block
+    width auto
+    height 26px
+    &.--versace
+      width 116px
+      height auto
+      +min(tabletLarge)
+        width 167px
+    &.--prada
+      width 127px
+      height auto
+      +min(tabletLarge)
+        width 194px
+    &.--zara
+      height 26px
+      width 63px
+    &.--gucci
+      width 110px
+    &.--calvin
+      height 23px
+    +min(tabletLarge)
+      height 36px
+      &.--zara
+        height 38px
+        width 91px
+      &.--gucci
+        width 156px
+      &.--calvin
+        height 34px
+

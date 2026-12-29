@@ -1,0 +1,125 @@
+{
+  "CS-001": {
+    "blk": {
+      "photos": [
+        {
+          "file": "product-gallery/cs-001-blk-front.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#ece8e7, #eeeceb)",
+          "alt": "Black cotton T-shirt with a rainbow gradient graphic",
+          "label": "Front view"
+        },
+        {
+          "file": "product-gallery/cs-001-blk-back.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#ece8e7, #efebea)",
+          "alt": "Black cotton T-shirt with a rainbow gradient graphic — back view",
+          "label": "Back view"
+        },
+        {
+          "file": "product-gallery/cs-001-blk-worn.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#dfd7d6, #dcd5d4)",
+          "alt": "Black cotton T-shirt with a rainbow gradient graphic — on a model",
+          "label": "On a model"
+        }
+      ]
+    }
+  },
+  "CS-004": {
+    "blk": {
+      "description": "Slim washed black jeans with a close fit, a touch of stretch and five classic pockets.",
+      "photos": [
+        {
+          "file": "product-gallery/cs-004-blk-front.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#edeae9, #f0edec)",
+          "alt": "Washed black skinny-fit jeans",
+          "label": "Front view"
+        },
+        {
+          "file": "product-gallery/cs-004-blk-back.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#ede9e8, #f1edec)",
+          "alt": "Washed black skinny-fit jeans — back view",
+          "label": "Back view"
+        },
+        {
+          "file": "product-gallery/cs-004-blk-worn.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#e7e1e1, #e8e3e3)",
+          "alt": "Washed black skinny-fit jeans — on a model",
+          "label": "On a model"
+        }
+      ]
+    }
+  },
+  "CS-008": {
+    "wht": {
+      "photos": [
+        {
+          "file": "product-gallery/cs-008-wht-front.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#eeeae9, #efeae9)",
+          "alt": "White T-shirt with a blue Courage graphic",
+          "label": "Front view"
+        },
+        {
+          "file": "product-gallery/cs-008-wht-back.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#eeeaea, #eeebea)",
+          "alt": "White T-shirt with a blue Courage graphic — back view",
+          "label": "Back view"
+        },
+        {
+          "file": "product-gallery/cs-008-wht-worn.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#e8e3e3, #e9e4e4)",
+          "alt": "White T-shirt with a blue Courage graphic — on a model",
+          "label": "On a model"
+        }
+      ]
+    }
+  },
+  "GY-001": {
+    "blk": {
+      "name": "Mesh Training Tee",
+      "description": "A black training tee with breathable mesh panels and a lightweight, easy-moving fit.",
+      "photos": [
+        {
+          "file": "product-gallery/gy-001-blk-front.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#ebe6e5, #ece7e6)",
+          "alt": "Black training T-shirt with breathable mesh panels",
+          "label": "Front view"
+        },
+        {
+          "file": "product-gallery/gy-001-blk-back.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#ebe7e6, #ede8e8)",
+          "alt": "Black training T-shirt with breathable mesh panels — back view",
+          "label": "Back view"
+        },
+        {
+          "file": "product-gallery/gy-001-blk-worn.webp",
+          "width": 960,
+          "height": 1200,
+          "background": "linear-gradient(#e7e2e0, #eae4e3)",
+          "alt": "Black training T-shirt with breathable mesh panels — on a model",
+          "label": "On a model"
+        }
+      ]
+    }
+  }
+}

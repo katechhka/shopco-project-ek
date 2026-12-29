@@ -1,0 +1,21 @@
+<template id="cart-preview-wrapper">
+  <div class="cart-preview">
+    <section class="cart-preview__panel" id="cart-preview" aria-labelledby="cart-preview-title" hidden>
+      <h2 id="cart-preview-title">Shopping Cart</h2>
+      <p class="cart-preview__empty">Your cart is empty.</p>
+      <ul class="cart-preview__items" aria-label="Cart items" hidden></ul>
+      <a class="btn">View Cart</a>
+    </section>
+  </div>
+</template>
+
+<template id="cart-preview-item">
+  <li class="cart-preview__item">
+    <img alt="">
+    <div>
+      <a></a>
+      <p><span data-size></span> · <span data-color></span></p>
+      <p data-price></p>
+    </div>
+  </li>
+</template>

@@ -1,0 +1,937 @@
+{
+  "image-39-1352-1.png": [
+    {
+      "file": "optimized/image-39-1352-1-320.webp",
+      "width": 320,
+      "bytes": 5062
+    },
+    {
+      "file": "optimized/image-39-1352-1-640.webp",
+      "width": 640,
+      "bytes": 12956
+    },
+    {
+      "file": "optimized/image-39-1352-1-960.webp",
+      "width": 960,
+      "bytes": 24186
+    }
+  ],
+  "image-38-508-1.png": [
+    {
+      "file": "optimized/image-38-508-1-320.webp",
+      "width": 320,
+      "bytes": 3726
+    },
+    {
+      "file": "optimized/image-38-508-1-640.webp",
+      "width": 640,
+      "bytes": 16612
+    },
+    {
+      "file": "optimized/image-38-508-1-960.webp",
+      "width": 960,
+      "bytes": 48456
+    }
+  ],
+  "catalog-striped-tshirt.png": [
+    {
+      "file": "optimized/catalog-striped-tshirt-320.webp",
+      "width": 320,
+      "bytes": 4674
+    },
+    {
+      "file": "optimized/catalog-striped-tshirt-640.webp",
+      "width": 640,
+      "bytes": 11880
+    },
+    {
+      "file": "optimized/catalog-striped-tshirt-960.webp",
+      "width": 960,
+      "bytes": 20286
+    }
+  ],
+  "home-image-15.png": [
+    {
+      "file": "optimized/home-image-15-320.webp",
+      "width": 320,
+      "bytes": 6034
+    },
+    {
+      "file": "optimized/home-image-15-640.webp",
+      "width": 640,
+      "bytes": 25740
+    },
+    {
+      "file": "optimized/home-image-15-960.webp",
+      "width": 960,
+      "bytes": 62234
+    }
+  ],
+  "home-image-2.png": [
+    {
+      "file": "optimized/home-image-2-320.webp",
+      "width": 320,
+      "bytes": 10184
+    },
+    {
+      "file": "optimized/home-image-2-640.webp",
+      "width": 640,
+      "bytes": 33758
+    },
+    {
+      "file": "optimized/home-image-2-960.webp",
+      "width": 960,
+      "bytes": 69162
+    }
+  ],
+  "home-image-7.png": [
+    {
+      "file": "optimized/home-image-7-320.webp",
+      "width": 320,
+      "bytes": 5000
+    },
+    {
+      "file": "optimized/home-image-7-640.webp",
+      "width": 640,
+      "bytes": 12942
+    },
+    {
+      "file": "optimized/home-image-7-960.webp",
+      "width": 960,
+      "bytes": 23426
+    }
+  ],
+  "home-image-14.png": [
+    {
+      "file": "optimized/home-image-14-320.webp",
+      "width": 320,
+      "bytes": 6476
+    },
+    {
+      "file": "optimized/home-image-14-640.webp",
+      "width": 640,
+      "bytes": 24218
+    },
+    {
+      "file": "optimized/home-image-14-960.webp",
+      "width": 960,
+      "bytes": 48332
+    }
+  ],
+  "home-image-4.png": [
+    {
+      "file": "optimized/home-image-4-320.webp",
+      "width": 320,
+      "bytes": 5238
+    },
+    {
+      "file": "optimized/home-image-4-640.webp",
+      "width": 640,
+      "bytes": 12906
+    },
+    {
+      "file": "optimized/home-image-4-960.webp",
+      "width": 960,
+      "bytes": 24840
+    }
+  ],
+  "home-image-16.png": [
+    {
+      "file": "optimized/home-image-16-320.webp",
+      "width": 320,
+      "bytes": 5606
+    },
+    {
+      "file": "optimized/home-image-16-640.webp",
+      "width": 640,
+      "bytes": 23158
+    },
+    {
+      "file": "optimized/home-image-16-960.webp",
+      "width": 960,
+      "bytes": 54528
+    }
+  ],
+  "home-image-1.png": [
+    {
+      "file": "optimized/home-image-1-320.webp",
+      "width": 320,
+      "bytes": 2510
+    },
+    {
+      "file": "optimized/home-image-1-640.webp",
+      "width": 640,
+      "bytes": 7044
+    },
+    {
+      "file": "optimized/home-image-1-960.webp",
+      "width": 960,
+      "bytes": 13300
+    }
+  ],
+  "home-image-19.png": [
+    {
+      "file": "optimized/home-image-19-320.webp",
+      "width": 320,
+      "bytes": 3084
+    },
+    {
+      "file": "optimized/home-image-19-640.webp",
+      "width": 640,
+      "bytes": 9334
+    },
+    {
+      "file": "optimized/home-image-19-960.webp",
+      "width": 960,
+      "bytes": 20174
+    }
+  ],
+  "catalog-formal-blazer.webp": [
+    {
+      "file": "optimized/catalog-formal-blazer-320.webp",
+      "width": 320,
+      "bytes": 3852
+    },
+    {
+      "file": "optimized/catalog-formal-blazer-640.webp",
+      "width": 640,
+      "bytes": 13674
+    },
+    {
+      "file": "optimized/catalog-formal-blazer-720.webp",
+      "width": 720,
+      "bytes": 36620
+    }
+  ],
+  "catalog-party-shirt.webp": [
+    {
+      "file": "optimized/catalog-party-shirt-320.webp",
+      "width": 320,
+      "bytes": 4700
+    },
+    {
+      "file": "optimized/catalog-party-shirt-640.webp",
+      "width": 640,
+      "bytes": 12390
+    },
+    {
+      "file": "optimized/catalog-party-shirt-720.webp",
+      "width": 720,
+      "bytes": 22252
+    }
+  ],
+  "catalog-gym-tshirt.webp": [
+    {
+      "file": "optimized/catalog-gym-tshirt-320.webp",
+      "width": 320,
+      "bytes": 4696
+    },
+    {
+      "file": "optimized/catalog-gym-tshirt-640.webp",
+      "width": 640,
+      "bytes": 14792
+    },
+    {
+      "file": "optimized/catalog-gym-tshirt-720.webp",
+      "width": 720,
+      "bytes": 37044
+    }
+  ],
+  "product-gallery/cs-001-back.webp": [
+    {
+      "file": "optimized/cs-001-back-320.webp",
+      "width": 320,
+      "bytes": 1968
+    },
+    {
+      "file": "optimized/cs-001-back-640.webp",
+      "width": 640,
+      "bytes": 4910
+    },
+    {
+      "file": "optimized/cs-001-back-800.webp",
+      "width": 800,
+      "bytes": 7398
+    }
+  ],
+  "product-gallery/cs-001-worn.webp": [
+    {
+      "file": "optimized/cs-001-worn-320.webp",
+      "width": 320,
+      "bytes": 6732
+    },
+    {
+      "file": "optimized/cs-001-worn-640.webp",
+      "width": 640,
+      "bytes": 17584
+    },
+    {
+      "file": "optimized/cs-001-worn-960.webp",
+      "width": 960,
+      "bytes": 32228
+    }
+  ],
+  "product-gallery/cs-002-back.webp": [
+    {
+      "file": "optimized/cs-002-back-320.webp",
+      "width": 320,
+      "bytes": 3184
+    },
+    {
+      "file": "optimized/cs-002-back-640.webp",
+      "width": 640,
+      "bytes": 14218
+    },
+    {
+      "file": "optimized/cs-002-back-960.webp",
+      "width": 960,
+      "bytes": 47728
+    }
+  ],
+  "product-gallery/cs-002-worn.webp": [
+    {
+      "file": "optimized/cs-002-worn-320.webp",
+      "width": 320,
+      "bytes": 7520
+    },
+    {
+      "file": "optimized/cs-002-worn-640.webp",
+      "width": 640,
+      "bytes": 24406
+    },
+    {
+      "file": "optimized/cs-002-worn-960.webp",
+      "width": 960,
+      "bytes": 65498
+    }
+  ],
+  "product-gallery/cs-003-back.webp": [
+    {
+      "file": "optimized/cs-003-back-320.webp",
+      "width": 320,
+      "bytes": 4568
+    },
+    {
+      "file": "optimized/cs-003-back-640.webp",
+      "width": 640,
+      "bytes": 11124
+    },
+    {
+      "file": "optimized/cs-003-back-960.webp",
+      "width": 960,
+      "bytes": 20318
+    }
+  ],
+  "product-gallery/cs-003-worn.webp": [
+    {
+      "file": "optimized/cs-003-worn-320.webp",
+      "width": 320,
+      "bytes": 10024
+    },
+    {
+      "file": "optimized/cs-003-worn-640.webp",
+      "width": 640,
+      "bytes": 26002
+    },
+    {
+      "file": "optimized/cs-003-worn-960.webp",
+      "width": 960,
+      "bytes": 48552
+    }
+  ],
+  "product-gallery/cs-004-back.webp": [
+    {
+      "file": "optimized/cs-004-back-320.webp",
+      "width": 320,
+      "bytes": 7950
+    },
+    {
+      "file": "optimized/cs-004-back-640.webp",
+      "width": 640,
+      "bytes": 34384
+    },
+    {
+      "file": "optimized/cs-004-back-960.webp",
+      "width": 960,
+      "bytes": 98564
+    }
+  ],
+  "product-gallery/cs-004-worn.webp": [
+    {
+      "file": "optimized/cs-004-worn-320.webp",
+      "width": 320,
+      "bytes": 6556
+    },
+    {
+      "file": "optimized/cs-004-worn-640.webp",
+      "width": 640,
+      "bytes": 17374
+    },
+    {
+      "file": "optimized/cs-004-worn-960.webp",
+      "width": 960,
+      "bytes": 38378
+    }
+  ],
+  "product-gallery/cs-005-back.webp": [
+    {
+      "file": "optimized/cs-005-back-320.webp",
+      "width": 320,
+      "bytes": 13088
+    },
+    {
+      "file": "optimized/cs-005-back-640.webp",
+      "width": 640,
+      "bytes": 37942
+    },
+    {
+      "file": "optimized/cs-005-back-960.webp",
+      "width": 960,
+      "bytes": 80204
+    }
+  ],
+  "product-gallery/cs-005-worn.webp": [
+    {
+      "file": "optimized/cs-005-worn-320.webp",
+      "width": 320,
+      "bytes": 8052
+    },
+    {
+      "file": "optimized/cs-005-worn-640.webp",
+      "width": 640,
+      "bytes": 22746
+    },
+    {
+      "file": "optimized/cs-005-worn-960.webp",
+      "width": 960,
+      "bytes": 46190
+    }
+  ],
+  "product-gallery/cs-006-back.webp": [
+    {
+      "file": "optimized/cs-006-back-320.webp",
+      "width": 320,
+      "bytes": 4770
+    },
+    {
+      "file": "optimized/cs-006-back-640.webp",
+      "width": 640,
+      "bytes": 12088
+    },
+    {
+      "file": "optimized/cs-006-back-960.webp",
+      "width": 960,
+      "bytes": 23574
+    }
+  ],
+  "product-gallery/cs-006-worn.webp": [
+    {
+      "file": "optimized/cs-006-worn-320.webp",
+      "width": 320,
+      "bytes": 9642
+    },
+    {
+      "file": "optimized/cs-006-worn-640.webp",
+      "width": 640,
+      "bytes": 24658
+    },
+    {
+      "file": "optimized/cs-006-worn-960.webp",
+      "width": 960,
+      "bytes": 48578
+    }
+  ],
+  "product-gallery/cs-007-back.webp": [
+    {
+      "file": "optimized/cs-007-back-320.webp",
+      "width": 320,
+      "bytes": 7594
+    },
+    {
+      "file": "optimized/cs-007-back-640.webp",
+      "width": 640,
+      "bytes": 22414
+    },
+    {
+      "file": "optimized/cs-007-back-960.webp",
+      "width": 960,
+      "bytes": 47980
+    }
+  ],
+  "product-gallery/cs-007-worn.webp": [
+    {
+      "file": "optimized/cs-007-worn-320.webp",
+      "width": 320,
+      "bytes": 14160
+    },
+    {
+      "file": "optimized/cs-007-worn-640.webp",
+      "width": 640,
+      "bytes": 39364
+    },
+    {
+      "file": "optimized/cs-007-worn-800.webp",
+      "width": 800,
+      "bytes": 66194
+    }
+  ],
+  "product-gallery/cs-008-back.webp": [
+    {
+      "file": "optimized/cs-008-back-320.webp",
+      "width": 320,
+      "bytes": 3988
+    },
+    {
+      "file": "optimized/cs-008-back-640.webp",
+      "width": 640,
+      "bytes": 10256
+    },
+    {
+      "file": "optimized/cs-008-back-960.webp",
+      "width": 960,
+      "bytes": 20472
+    }
+  ],
+  "product-gallery/cs-008-worn.webp": [
+    {
+      "file": "optimized/cs-008-worn-320.webp",
+      "width": 320,
+      "bytes": 9366
+    },
+    {
+      "file": "optimized/cs-008-worn-640.webp",
+      "width": 640,
+      "bytes": 23684
+    },
+    {
+      "file": "optimized/cs-008-worn-960.webp",
+      "width": 960,
+      "bytes": 50090
+    }
+  ],
+  "product-gallery/cs-009-back.webp": [
+    {
+      "file": "optimized/cs-009-back-320.webp",
+      "width": 320,
+      "bytes": 7878
+    },
+    {
+      "file": "optimized/cs-009-back-640.webp",
+      "width": 640,
+      "bytes": 32186
+    },
+    {
+      "file": "optimized/cs-009-back-960.webp",
+      "width": 960,
+      "bytes": 81358
+    }
+  ],
+  "product-gallery/cs-009-worn.webp": [
+    {
+      "file": "optimized/cs-009-worn-320.webp",
+      "width": 320,
+      "bytes": 6192
+    },
+    {
+      "file": "optimized/cs-009-worn-640.webp",
+      "width": 640,
+      "bytes": 17882
+    },
+    {
+      "file": "optimized/cs-009-worn-960.webp",
+      "width": 960,
+      "bytes": 39740
+    }
+  ],
+  "product-gallery/cs-010-back.webp": [
+    {
+      "file": "optimized/cs-010-back-320.webp",
+      "width": 320,
+      "bytes": 2784
+    },
+    {
+      "file": "optimized/cs-010-back-640.webp",
+      "width": 640,
+      "bytes": 7612
+    },
+    {
+      "file": "optimized/cs-010-back-960.webp",
+      "width": 960,
+      "bytes": 14912
+    }
+  ],
+  "product-gallery/cs-010-worn.webp": [
+    {
+      "file": "optimized/cs-010-worn-320.webp",
+      "width": 320,
+      "bytes": 7042
+    },
+    {
+      "file": "optimized/cs-010-worn-640.webp",
+      "width": 640,
+      "bytes": 18046
+    },
+    {
+      "file": "optimized/cs-010-worn-960.webp",
+      "width": 960,
+      "bytes": 35968
+    }
+  ],
+  "product-gallery/cs-011-back.webp": [
+    {
+      "file": "optimized/cs-011-back-320.webp",
+      "width": 320,
+      "bytes": 3378
+    },
+    {
+      "file": "optimized/cs-011-back-640.webp",
+      "width": 640,
+      "bytes": 10500
+    },
+    {
+      "file": "optimized/cs-011-back-960.webp",
+      "width": 960,
+      "bytes": 23920
+    }
+  ],
+  "product-gallery/cs-011-worn.webp": [
+    {
+      "file": "optimized/cs-011-worn-320.webp",
+      "width": 320,
+      "bytes": 5378
+    },
+    {
+      "file": "optimized/cs-011-worn-640.webp",
+      "width": 640,
+      "bytes": 13836
+    },
+    {
+      "file": "optimized/cs-011-worn-960.webp",
+      "width": 960,
+      "bytes": 28594
+    }
+  ],
+  "product-gallery/fm-001-back.webp": [
+    {
+      "file": "optimized/fm-001-back-320.webp",
+      "width": 320,
+      "bytes": 4446
+    },
+    {
+      "file": "optimized/fm-001-back-640.webp",
+      "width": 640,
+      "bytes": 17600
+    },
+    {
+      "file": "optimized/fm-001-back-960.webp",
+      "width": 960,
+      "bytes": 59878
+    }
+  ],
+  "product-gallery/fm-001-worn.webp": [
+    {
+      "file": "optimized/fm-001-worn-320.webp",
+      "width": 320,
+      "bytes": 6438
+    },
+    {
+      "file": "optimized/fm-001-worn-640.webp",
+      "width": 640,
+      "bytes": 19672
+    },
+    {
+      "file": "optimized/fm-001-worn-960.webp",
+      "width": 960,
+      "bytes": 53202
+    }
+  ],
+  "product-gallery/pt-001-back.webp": [
+    {
+      "file": "optimized/pt-001-back-320.webp",
+      "width": 320,
+      "bytes": 5726
+    },
+    {
+      "file": "optimized/pt-001-back-640.webp",
+      "width": 640,
+      "bytes": 15488
+    },
+    {
+      "file": "optimized/pt-001-back-960.webp",
+      "width": 960,
+      "bytes": 31568
+    }
+  ],
+  "product-gallery/pt-001-worn.webp": [
+    {
+      "file": "optimized/pt-001-worn-320.webp",
+      "width": 320,
+      "bytes": 6006
+    },
+    {
+      "file": "optimized/pt-001-worn-640.webp",
+      "width": 640,
+      "bytes": 15146
+    },
+    {
+      "file": "optimized/pt-001-worn-960.webp",
+      "width": 960,
+      "bytes": 31270
+    }
+  ],
+  "product-gallery/gy-001-back.webp": [
+    {
+      "file": "optimized/gy-001-back-320.webp",
+      "width": 320,
+      "bytes": 5554
+    },
+    {
+      "file": "optimized/gy-001-back-640.webp",
+      "width": 640,
+      "bytes": 18540
+    },
+    {
+      "file": "optimized/gy-001-back-960.webp",
+      "width": 960,
+      "bytes": 55264
+    }
+  ],
+  "product-gallery/gy-001-worn.webp": [
+    {
+      "file": "optimized/gy-001-worn-320.webp",
+      "width": 320,
+      "bytes": 9400
+    },
+    {
+      "file": "optimized/gy-001-worn-640.webp",
+      "width": 640,
+      "bytes": 24932
+    },
+    {
+      "file": "optimized/gy-001-worn-960.webp",
+      "width": 960,
+      "bytes": 53890
+    }
+  ],
+  "product-gallery/cs-001-blk-front.webp": [
+    {
+      "file": "optimized/cs-001-blk-front-320.webp",
+      "width": 320,
+      "bytes": 9620
+    },
+    {
+      "file": "optimized/cs-001-blk-front-640.webp",
+      "width": 640,
+      "bytes": 25458
+    },
+    {
+      "file": "optimized/cs-001-blk-front-960.webp",
+      "width": 960,
+      "bytes": 56202
+    }
+  ],
+  "product-gallery/cs-001-blk-back.webp": [
+    {
+      "file": "optimized/cs-001-blk-back-320.webp",
+      "width": 320,
+      "bytes": 2974
+    },
+    {
+      "file": "optimized/cs-001-blk-back-640.webp",
+      "width": 640,
+      "bytes": 7072
+    },
+    {
+      "file": "optimized/cs-001-blk-back-960.webp",
+      "width": 960,
+      "bytes": 13610
+    }
+  ],
+  "product-gallery/cs-001-blk-worn.webp": [
+    {
+      "file": "optimized/cs-001-blk-worn-320.webp",
+      "width": 320,
+      "bytes": 7460
+    },
+    {
+      "file": "optimized/cs-001-blk-worn-640.webp",
+      "width": 640,
+      "bytes": 18568
+    },
+    {
+      "file": "optimized/cs-001-blk-worn-960.webp",
+      "width": 960,
+      "bytes": 33246
+    }
+  ],
+  "product-gallery/cs-004-blk-front.webp": [
+    {
+      "file": "optimized/cs-004-blk-front-320.webp",
+      "width": 320,
+      "bytes": 5120
+    },
+    {
+      "file": "optimized/cs-004-blk-front-640.webp",
+      "width": 640,
+      "bytes": 20378
+    },
+    {
+      "file": "optimized/cs-004-blk-front-960.webp",
+      "width": 960,
+      "bytes": 58832
+    }
+  ],
+  "product-gallery/cs-004-blk-back.webp": [
+    {
+      "file": "optimized/cs-004-blk-back-320.webp",
+      "width": 320,
+      "bytes": 5042
+    },
+    {
+      "file": "optimized/cs-004-blk-back-640.webp",
+      "width": 640,
+      "bytes": 22060
+    },
+    {
+      "file": "optimized/cs-004-blk-back-960.webp",
+      "width": 960,
+      "bytes": 67630
+    }
+  ],
+  "product-gallery/cs-004-blk-worn.webp": [
+    {
+      "file": "optimized/cs-004-blk-worn-320.webp",
+      "width": 320,
+      "bytes": 5742
+    },
+    {
+      "file": "optimized/cs-004-blk-worn-640.webp",
+      "width": 640,
+      "bytes": 14436
+    },
+    {
+      "file": "optimized/cs-004-blk-worn-960.webp",
+      "width": 960,
+      "bytes": 29612
+    }
+  ],
+  "product-gallery/cs-008-wht-front.webp": [
+    {
+      "file": "optimized/cs-008-wht-front-320.webp",
+      "width": 320,
+      "bytes": 4880
+    },
+    {
+      "file": "optimized/cs-008-wht-front-640.webp",
+      "width": 640,
+      "bytes": 12398
+    },
+    {
+      "file": "optimized/cs-008-wht-front-960.webp",
+      "width": 960,
+      "bytes": 25114
+    }
+  ],
+  "product-gallery/cs-008-wht-back.webp": [
+    {
+      "file": "optimized/cs-008-wht-back-320.webp",
+      "width": 320,
+      "bytes": 1910
+    },
+    {
+      "file": "optimized/cs-008-wht-back-640.webp",
+      "width": 640,
+      "bytes": 5224
+    },
+    {
+      "file": "optimized/cs-008-wht-back-960.webp",
+      "width": 960,
+      "bytes": 9430
+    }
+  ],
+  "product-gallery/cs-008-wht-worn.webp": [
+    {
+      "file": "optimized/cs-008-wht-worn-320.webp",
+      "width": 320,
+      "bytes": 7452
+    },
+    {
+      "file": "optimized/cs-008-wht-worn-640.webp",
+      "width": 640,
+      "bytes": 18598
+    },
+    {
+      "file": "optimized/cs-008-wht-worn-960.webp",
+      "width": 960,
+      "bytes": 35120
+    }
+  ],
+  "product-gallery/gy-001-blk-front.webp": [
+    {
+      "file": "optimized/gy-001-blk-front-320.webp",
+      "width": 320,
+      "bytes": 4840
+    },
+    {
+      "file": "optimized/gy-001-blk-front-640.webp",
+      "width": 640,
+      "bytes": 18736
+    },
+    {
+      "file": "optimized/gy-001-blk-front-960.webp",
+      "width": 960,
+      "bytes": 47634
+    }
+  ],
+  "product-gallery/gy-001-blk-back.webp": [
+    {
+      "file": "optimized/gy-001-blk-back-320.webp",
+      "width": 320,
+      "bytes": 4402
+    },
+    {
+      "file": "optimized/gy-001-blk-back-640.webp",
+      "width": 640,
+      "bytes": 15114
+    },
+    {
+      "file": "optimized/gy-001-blk-back-960.webp",
+      "width": 960,
+      "bytes": 38222
+    }
+  ],
+  "product-gallery/gy-001-blk-worn.webp": [
+    {
+      "file": "optimized/gy-001-blk-worn-320.webp",
+      "width": 320,
+      "bytes": 8132
+    },
+    {
+      "file": "optimized/gy-001-blk-worn-640.webp",
+      "width": 640,
+      "bytes": 20552
+    },
+    {
+      "file": "optimized/gy-001-blk-worn-960.webp",
+      "width": 960,
+      "bytes": 43304
+    }
+  ],
+  "home-image-13.jpeg": [
+    {
+      "file": "optimized/home-image-13-480.webp",
+      "width": 480,
+      "bytes": 24428
+    },
+    {
+      "file": "optimized/home-image-13-960.webp",
+      "width": 960,
+      "bytes": 82350
+    },
+    {
+      "file": "optimized/home-image-13-1440.webp",
+      "width": 1440,
+      "bytes": 185264
+    }
+  ]
+}

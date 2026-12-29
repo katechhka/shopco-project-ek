@@ -1,0 +1,245 @@
+.support
+  .catalog__crumbs svg
+    transform rotate(-90deg)
+  &__hero
+    padding 28px 24px
+    margin-bottom 24px
+    border-radius 20px
+    background var(--color-footer)
+    +min(mobile)
+      padding 42px 40px
+    +min(tabletLarge)
+      padding 52px 64px
+      margin-bottom 32px
+      border-radius 32px
+    p
+      max-width 630px
+      margin 14px 0 0
+      color var(--color-muted)
+      font-size 16px
+      line-height 1.5
+  &__title.h1
+    max-width 900px
+    font-size clamp(26px, 6vw, 48px)
+    line-height 1.15
+    letter-spacing -.5px
+    overflow-wrap anywhere
+  &__contact-layout
+    display grid
+    gap 16px
+    +min(mobile)
+      grid-template-columns minmax(0, 1.6fr) minmax(0, 1fr)
+      gap 20px
+      align-items start
+  &__aside, &__policy
+    display grid
+    min-width 0
+    gap 16px
+    +min(tabletLarge)
+      gap 20px
+  &__policy
+    +min(mobile)
+      grid-template-columns repeat(2, minmax(0, 1fr))
+      #returns
+        grid-column 1 / -1
+  &__panel
+    min-width 0
+    padding 20px
+    border 1px solid var(--color-line)
+    border-radius 20px
+    scroll-margin-top 20px
+    +min(tabletLarge)
+      padding 32px
+    &.--soft
+      background var(--color-footer)
+      border-color transparent
+    h2
+      margin 0 0 12px
+      font-size 24px
+      line-height 1.25
+    > p
+      margin 0 0 16px
+      overflow-wrap anywhere
+      &:last-child
+        margin-bottom 0
+  &__topic
+    padding 18px 0
+    border-top 1px solid var(--color-line)
+    &:last-child
+      padding-bottom 0
+    h3
+      margin 0 0 8px
+      font-size 18px
+    p
+      margin 0 0 8px
+      font-size 14px
+      line-height 1.5
+      color var(--color-muted)
+  &__link
+    color var(--color-ink)
+    font-weight 600
+  &__jump
+    display flex
+    flex-wrap wrap
+    gap 8px
+    margin-bottom 24px
+    .btn
+      min-height 42px
+      padding 8px 18px
+      font-size 14px
+  &__facts
+    display grid
+    gap 0
+    margin 20px 0
+    border-radius 16px
+    background var(--color-footer)
+    padding 8px 18px
+    > div
+      display flex
+      flex-wrap wrap
+      justify-content space-between
+      align-items baseline
+      gap 6px 16px
+      padding 12px 0
+      & + div
+        border-top 1px solid var(--color-line)
+    span
+      color var(--color-muted)
+    strong
+      font-size 16px
+  &__steps
+    display grid
+    gap 14px
+    padding-left 24px
+    margin 20px 0
+    li
+      padding-left 5px
+      &::marker
+        font-weight 700
+    p
+      margin 4px 0 0
+      color var(--color-muted)
+      line-height 1.5
+  &__subheading
+    margin 26px 0 10px
+    font-size 18px
+  &__checklist
+    display grid
+    gap 9px
+    margin 0
+    padding-left 22px
+    color var(--color-muted)
+    line-height 1.5
+  &__note
+    color var(--color-muted)
+    font-size 13px
+    line-height 1.5
+  &__cta.btn
+    width 100%
+    +min(mobile)
+      width auto
+  &__help
+    display flex
+    flex-direction column
+    gap 16px
+    margin-top 20px
+    border-radius 20px
+    padding 24px
+    background var(--color-footer)
+    +min(mobile)
+      flex-direction row
+      align-items center
+      justify-content space-between
+    h2
+      margin 0 0 8px
+      font-size 24px
+    p
+      margin 0
+      color var(--color-muted)
+
+.support-form
+  margin-top 20px
+  &__fields
+    display grid
+    gap 16px
+    +min(tabletLarge)
+      grid-template-columns repeat(2, minmax(0, 1fr))
+  &__field
+    display grid
+    align-content start
+    gap 8px
+    min-width 0
+    font-weight 500
+    &.--full
+      grid-column 1 / -1
+    input, select, textarea
+      --field-background: var(--color-footer)
+      width 100%
+      min-width 0
+      border 1px solid transparent
+      border-radius 24px
+      padding 13px 16px
+      background var(--color-footer)
+      color var(--color-ink)
+      font inherit
+      font-weight 400
+    textarea
+      min-height 136px
+      resize vertical
+      border-radius 16px
+  &__note, &__status
+    color var(--color-muted)
+    font-size 13px
+    line-height 1.5
+    overflow-wrap anywhere
+  &__note
+    margin 16px 0
+  &__submit.btn
+    width 100%
+    border 0
+    cursor pointer
+    font-family inherit
+    +min(mobile)
+      width auto
+    &:disabled
+      opacity .6
+      cursor default
+  &__status.--error
+    color var(--color-cart-alert)
+
+.support-select
+  min-width 0
+  position relative
+  font-weight 400
+  &__trigger
+    select-trigger()
+    width 100%
+    min-height 50px
+    padding 13px 18px 13px 16px
+    border-color transparent
+    background var(--color-footer)
+    font-weight 400
+    text-align start
+    &:focus, &[aria-invalid='true']
+      field-focus()
+    span
+      min-width 0
+      overflow-wrap anywhere
+    svg
+      flex none
+      transition transform .2s ease
+  &__menu
+    select-menu()
+    inset-inline-start 0
+    min-width 100%
+    max-height var(--select-menu-space, 220px)
+    overflow-y auto
+    overscroll-behavior contain
+    z-index 3
+  &.--above &__menu
+    inset-block-start auto
+    inset-block-end calc(100% + 6px)
+  &__option
+    select-option()
+    &.--active
+      field-focus()

@@ -1,0 +1,174 @@
+.catalog
+  &__sort[hidden], &__open[hidden]
+    display none
+  &__query
+    margin 0 0 16px
+    color var(--color-muted)
+    overflow-wrap anywhere
+  &__crumbs
+    display flex
+    align-items center
+    gap 8px
+    border-top 1px solid var(--color-line)
+    padding 18px 0 14px
+    font-size 14px
+    a
+      color var(--color-muted)
+    svg
+      width 14px
+      height 14px
+      color var(--color-muted)
+    +min(tabletLarge)
+      padding 23px 0 24px
+      font-size 16px
+  &__layout
+    +min(tabletLarge)
+      display grid
+      grid-template-columns minmax(258px, 295px) minmax(0, 1fr)
+      align-items start
+      gap 20px
+  &__content
+    min-width 0
+  &__toolbar
+    display grid
+    grid-template-columns auto minmax(0, 1fr) auto
+    grid-template-areas 'heading count filters' 'sort sort sort'
+    align-items center
+    gap 4px 10px
+    margin-bottom 22px
+    +min(tabletLarge)
+      display flex
+      gap 12px
+      margin-bottom 14px
+  &__heading
+    grid-area heading
+    margin 0
+    font-size 24px
+    line-height 1.2
+    +min(tabletLarge)
+      margin-right auto
+      font-size 32px
+  &__count
+    grid-area count
+    margin 0
+    font-size 14px
+    color var(--color-muted)
+    +min(tabletLarge)
+      font-size 16px
+  &__sort
+    grid-area sort
+    display flex
+    align-items center
+    justify-self end
+    gap 8px
+    font-size 14px
+    white-space nowrap
+    color var(--color-muted)
+    +min(tabletLarge)
+      font-size 16px
+    &-control
+      position relative
+    &-trigger, &-option
+      &:focus-visible
+        outline 2px solid var(--color-muted)
+        outline-offset -2px
+    &-trigger
+      select-trigger()
+      min-width 154px
+      min-height 36px
+    &-menu
+      select-menu()
+      min-width max(100%, 186px)
+    &-option
+      select-option()
+  &__open.icon-button
+    grid-area filters
+    justify-self end
+    width 32px
+    height 32px
+    background var(--color-footer)
+    border-radius 50%
+    svg
+      width 18px
+      height 18px
+    +min(tabletLarge)
+      display none
+  &__grid
+    display grid
+    grid-template-columns repeat(2, minmax(0, 1fr))
+    gap 22px 14px
+    .product-card__media
+      border-radius 14px
+      background var(--color-catalog-media)
+    .product-card__prices
+      margin-top 0
+      @media (max-width: (mobile - 1)px)
+        gap 4px
+        font-size 18px
+        line-height 24px
+        del
+          font-size 14px
+    .product-card__discount
+      @media (max-width: (mobile - 1)px)
+        padding-inline 6px
+    +min(mobile)
+      grid-template-columns repeat(3, minmax(0, 1fr))
+      gap 32px 20px
+    +min(tabletLarge)
+      row-gap 36px
+      .product-card__media
+        border-radius 20px
+  &__pagination
+    display flex
+    flex-wrap wrap
+    align-items center
+    justify-content space-between
+    gap 6px
+    margin-top 24px
+    padding-top 18px
+    border-top 1px solid var(--color-line)
+    &[hidden]
+      display none
+    button
+      display inline-flex
+      align-items center
+      justify-content center
+      gap 6px
+      min-height 36px
+      padding 0 10px
+      border 1px solid var(--color-line)
+      border-radius 8px
+      color var(--color-ink)
+      background var(--color-paper)
+      font inherit
+      font-size 12px
+      cursor pointer
+      &:disabled
+        color var(--color-muted)
+        cursor default
+      svg
+        width 16px
+        height 16px
+    +min(tabletLarge)
+      margin-top 32px
+      button
+        font-size 14px
+  &__pages
+    display flex
+    gap 4px
+    button
+      min-width 34px
+      padding 0 4px
+      border-color transparent
+      &[aria-current='page']
+        background var(--color-footer)
+      &[hidden]
+        display none
+  &__arrow-back
+    transform rotate(180deg)
+  &__empty
+    margin 24px 0 0
+    color var(--color-muted)
+
+:root
+  --color-catalog-media: #f0eeed

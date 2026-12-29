@@ -1,0 +1,177 @@
+:root
+  --color-footer: #f0f0f0
+  --color-newsletter-error: #ffb6bc
+
+.visually-hidden
+  position absolute
+  width 1px
+  height 1px
+  overflow hidden
+  clip-path inset(50%)
+
+// A background underline also works on wrapping links without changing layout.
+a
+  text-decoration none
+  background-image linear-gradient(currentColor, currentColor)
+  background-repeat no-repeat
+  background-position left bottom
+  background-size 0 1px
+  transition background-size .25s ease
+  &:hover, &:focus-visible
+    background-size 100% 1px
+  @media (prefers-reduced-motion: reduce)
+    transition none
+
+.footer
+  margin-top var(--section-space)
+  padding-bottom 64px
+  background linear-gradient(to bottom, var(--color-paper) 135px, var(--color-footer) 135px)
+  +min(tabletLarge)
+    padding-bottom 72px
+    background linear-gradient(to bottom, var(--color-paper) 90px, var(--color-footer) 90px)
+  &__main
+    display grid
+    grid-template-columns repeat(2, minmax(0, 1fr))
+    gap 28px 20px
+    padding 28px 0 38px
+    +min(mobile)
+      grid-template-columns repeat(3, minmax(0, 1fr))
+    +min(tabletLarge)
+      grid-template-columns 250px repeat(3, auto)
+      justify-content space-between
+      gap 40px
+      padding 40px 0 48px
+  &__brand
+    grid-column 1 / -1
+    +min(tabletLarge)
+      grid-column auto
+    p
+      margin 14px 0 20px
+      color var(--color-muted)
+      font-size 14px
+      line-height 22px
+      +min(tabletLarge)
+        margin 20px 0 30px
+  &__socials
+    display flex
+    gap 12px
+  &__social
+    display inline-flex
+    align-items center
+    justify-content center
+    width 28px
+    height 28px
+    border 1px solid var(--color-line)
+    border-radius 50%
+    background-color var(--color-paper)
+    transition background-color .25s, background-size .25s
+    img
+      transition filter .25s
+    &.--facebook img
+      filter invert(1)
+    &:hover, &:focus-visible
+      background-color var(--color-ink)
+      img
+        filter invert(1)
+      &.--facebook img
+        filter none
+  &__heading
+    margin 0 0 20px
+    font-size 14px
+    font-weight 500
+    letter-spacing 3px
+    text-transform uppercase
+    +min(tabletLarge)
+      font-size 16px
+      margin-bottom 26px
+  &__nav
+    min-width 0
+    ul
+      list-style none
+      padding 0
+      margin 0
+      display grid
+      gap 16px
+    a
+      color var(--color-muted)
+      font-size 14px
+      line-height 20px
+      overflow-wrap anywhere
+      +min(tabletLarge)
+        font-size 16px
+  &__bottom
+    border-top 1px solid var(--color-line)
+    padding-top 16px
+    text-align center
+    +min(mobile)
+      display flex
+      align-items center
+      justify-content space-between
+    p
+      margin 0
+      font-size 14px
+      color var(--color-muted)
+  &__payments
+    display flex
+    justify-content center
+    margin-top 8px
+    +min(mobile)
+      margin-top 0
+
+.newsletter
+  display grid
+  gap 28px
+  padding 32px 24px 28px
+  border-radius 20px
+  background var(--color-ink)
+  color var(--color-paper)
+  +min(tabletLarge)
+    grid-template-columns minmax(0, 560px) 349px
+    align-items center
+    justify-content space-between
+    padding 36px 64px
+  &__title
+    margin 0
+    font-family 'Special Gothic Expanded One', sans-serif
+    font-size 29px
+    font-weight 400
+    line-height 1.15
+    text-transform uppercase
+    +min(tabletLarge)
+      font-size 38px
+  &__form
+    display grid
+    gap 12px
+    min-width 0
+  &__field input
+    width 100%
+    min-width 0
+    border 0
+    border-radius 62px
+    padding 12px 20px
+    font inherit
+    font-size 14px
+    min-height 42px
+    +min(tabletLarge)
+      min-height 48px
+      font-size 16px
+  &__submit.btn
+    border 0
+    border-radius 62px
+    min-height 42px
+    padding 12px 16px
+    font inherit
+    font-size 14px
+    font-weight 500
+    cursor pointer
+    &:disabled
+      cursor default
+      opacity .7
+    +min(tabletLarge)
+      min-height 46px
+      font-size 16px
+  &__status
+    margin 0
+    font-size 14px
+    &.--error
+      color var(--color-newsletter-error)

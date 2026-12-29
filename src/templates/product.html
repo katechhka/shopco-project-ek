@@ -1,0 +1,121 @@
+<template>
+  <nav class="catalog__crumbs product-detail__crumbs" aria-label="Breadcrumb">
+    <a href="../../">Home</a>
+    <svg aria-hidden="true"><use href="#catalog-chevron"></use></svg>
+    <a data-product-section></a>
+    <svg aria-hidden="true"><use href="#catalog-chevron"></use></svg>
+    <span data-product-type aria-current="page"></span>
+  </nav>
+  <section class="product-detail__overview" aria-label="Product overview">
+    <div class="product-gallery">
+      <picture class="product-gallery__main">
+        <img alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="product-gallery__thumbs" role="group" aria-label="Product photos" hidden></div>
+      <template data-photo-button>
+        <button type="button">
+          <picture><img alt="" decoding="async"></picture>
+        </button>
+      </template>
+    </div>
+    <div class="product-detail__summary">
+      <h1 class="h1 product-detail__title"></h1>
+      <div class="product-card__prices product-detail__prices"></div>
+      <p class="main-text product-detail__description"></p>
+      <form class="product-options">
+        <fieldset>
+          <legend>Select Colors</legend>
+          <div class="product-options__choices" data-colors></div>
+        </fieldset>
+        <fieldset>
+          <legend>Choose Size</legend>
+          <div class="product-options__choices" data-sizes></div>
+          <p class="product-options__note" data-stock role="status"></p>
+        </fieldset>
+        <div class="product-options__actions">
+          <div class="product-options__quantity" role="group" aria-label="Quantity">
+            <button type="button" aria-label="Decrease quantity" data-decrease>−</button>
+            <output data-quantity aria-live="polite">1</output>
+            <button type="button" aria-label="Increase quantity" data-increase>+</button>
+          </div>
+          <button class="btn product-detail__button" type="submit" data-add>Add to Cart</button>
+        </div>
+        <p class="product-options__note" data-cart-status role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+  <section class="product-info" aria-label="Product information">
+    <div class="product-info__tabs" role="tablist" aria-label="Product information">
+      <button type="button" role="tab" id="details-tab" aria-controls="details-panel" aria-selected="true">Product Details</button>
+      <button type="button" role="tab" id="faq-tab" aria-controls="faq-panel" aria-selected="false" tabindex="-1">FAQs</button>
+    </div>
+    <div class="product-info__panel" id="details-panel" role="tabpanel" aria-labelledby="details-tab" tabindex="0">
+      <h2>Product Details</h2>
+      <p data-description></p>
+      <ul class="product-info__specs">
+        <li><strong>Material</strong> <span data-material></span></li>
+        <li><strong>Fit</strong> <span data-fit></span></li>
+        <li><strong>Care</strong> <span data-care></span></li>
+      </ul>
+      <div class="product-info__size-guide">
+        <table>
+          <caption>Size guide · body measurements in cm</caption>
+          <thead>
+            <tr><th scope="col">Size</th><th scope="col">Chest</th><th scope="col">Waist</th><th scope="col">Hips</th></tr>
+          </thead>
+          <tbody data-size-guide></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="product-info__panel" id="faq-panel" role="tabpanel" aria-labelledby="faq-tab" tabindex="0" hidden>
+      <h2>Frequently Asked Questions</h2>
+      <div class="product-faq">
+        <div class="product-faq__item">
+          <h3>
+            <button class="product-faq__question" type="button" aria-expanded="false" aria-controls="faq-size">How do I choose a size?</button>
+          </h3>
+          <div class="product-faq__answer" id="faq-size" inert>
+            <div class="product-faq__body">
+              <p>Measure yourself and compare the result with the size guide under Product Details. For tops use your chest measurement, and for jeans or shorts start with your waist and hips.</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-faq__item">
+          <h3>
+            <button class="product-faq__question" type="button" aria-expanded="false" aria-controls="faq-stock">Why are some sizes unavailable?</button>
+          </h3>
+          <div class="product-faq__answer" id="faq-stock" inert>
+            <div class="product-faq__body">
+              <p>Availability depends on the selected color. Try another color to see its sizes and stock.</p>
+            </div>
+          </div>
+        </div>
+        <div class="product-faq__item">
+          <h3>
+            <button class="product-faq__question" type="button" aria-expanded="false" aria-controls="faq-care">How should I care for this item?</button>
+          </h3>
+          <div class="product-faq__answer" id="faq-care" inert>
+            <div class="product-faq__body">
+              <p data-faq-care></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="product-detail__related" aria-label="Related products">
+    <h2 class="section-title">You Might Also Like</h2>
+    <div class="products__list" tabindex="0" role="group" aria-label="Related products"></div>
+  </section>
+  <template data-related-card>
+    <article class="product-card">
+      <a class="product-card__link">
+        <picture class="product-card__media">
+          <img alt="" loading="lazy" decoding="async">
+        </picture>
+        <h3 class="product-card__title"></h3>
+      </a>
+      <div class="product-card__prices"></div>
+    </article>
+  </template>
+</template>

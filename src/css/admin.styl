@@ -1,0 +1,588 @@
+@require 'site/set'
+@require 'site/fonts'
+@require 'site/base'
+@require 'site/select-menu'
+
+:root
+  --color-admin-background: #f6f6f4
+  --color-admin-new: #e9efff
+  --color-admin-processing: #fbefd7
+  --color-admin-shipped: #e8edfa
+  --color-admin-delivered: #e0f0e6
+  --color-admin-cancelled: #f8e4e1
+  --color-admin-error: #a12620
+
+[hidden]
+  display none !important
+
+body
+  background var(--color-admin-background)
+
+.admin-header
+  border-bottom 1px solid var(--color-line)
+  background var(--color-paper)
+  &__inner, &__actions
+    display flex
+    align-items center
+    gap 14px
+  &__inner
+    min-height 66px
+    justify-content space-between
+    flex-wrap wrap
+    padding-block 10px
+    +min(mobile)
+      min-height 76px
+  &__brand
+    display inline-flex
+    align-items center
+    gap 10px
+    font-family 'Special Gothic Expanded One', sans-serif
+    font-size clamp(18px, 4.6vw, 27px)
+    letter-spacing -1px
+    text-decoration none
+    color inherit
+    span
+      font-family 'Satoshi', sans-serif
+      font-size 12px
+      font-weight 600
+      letter-spacing 0
+      border 1px solid var(--color-line)
+      border-radius 16px
+      padding 3px 8px
+  &__store
+    color inherit
+    font-size 14px
+    text-underline-offset 3px
+    white-space nowrap
+
+.admin
+  padding-block 38px 72px
+  +min(mobile)
+    padding-block 58px 88px
+  &__status:empty
+    display none
+
+.admin-login
+  width 100%
+  max-width 420px
+  margin 28px auto
+  padding 24px
+  border 1px solid var(--color-line)
+  border-radius 20px
+  background var(--color-paper)
+  +min(mobile)
+    padding 36px
+  h1
+    margin 0 0 24px
+    font-size 29px
+    line-height 1.15
+  form
+    display grid
+    gap 16px
+    .admin-button
+      margin-top 4px
+
+.admin-button
+  display inline-flex
+  justify-content center
+  align-items center
+  min-height 42px
+  padding 8px 18px
+  border-radius 50px
+  border 1px solid transparent
+  background var(--color-ink)
+  color var(--color-paper)
+  font inherit
+  font-weight 600
+  line-height 1.25
+  cursor pointer
+  &:hover:not(:disabled)
+    background var(--color-button-hover)
+  &.--quiet
+    background var(--color-paper)
+    border-color var(--color-line)
+    color var(--color-ink)
+    &:hover:not(:disabled)
+      background var(--color-admin-background)
+  &:disabled
+    opacity .55
+    cursor default
+
+.admin-field
+  display grid
+  gap 6px
+  min-width 0
+  font-size 14px
+  font-weight 600
+  &.--inline
+    display flex
+    align-items center
+    gap 10px
+  input, select, textarea
+    width 100%
+    min-height 42px
+    min-width 0
+    border 1px solid var(--color-line)
+    border-radius 12px
+    padding 8px 12px
+    background var(--color-paper)
+    color var(--color-ink)
+    font inherit
+    font-weight 400
+  textarea
+    resize vertical
+  select
+    padding-right 28px
+
+.admin-select
+  min-width 0
+  position relative
+  font-weight 400
+  &__trigger
+    select-trigger()
+    width 100%
+    min-height 42px
+    text-align start
+    &:focus, &[aria-invalid='true']
+      field-focus()
+    &:disabled
+      opacity .55
+      cursor default
+    svg
+      flex none
+  &__menu
+    select-menu()
+    inset-inline-start 0
+    min-width 100%
+    max-height var(--select-menu-space, 220px)
+    overflow-y auto
+    overscroll-behavior contain
+  &.--above &__menu
+    inset-block-start auto
+    inset-block-end calc(100% + 6px)
+  &__option
+    select-option()
+    &.--active
+      field-focus()
+
+.admin-message
+  margin 10px 0
+  font-size 14px
+  line-height 20px
+  overflow-wrap anywhere
+  &[data-error]
+    color var(--color-admin-error)
+  &:empty
+    display none
+
+.admin-dashboard
+  &__header
+    display flex
+    align-items baseline
+    justify-content space-between
+    flex-wrap wrap
+    gap 8px 20px
+    margin-bottom 20px
+    h1
+      margin 0
+      font-size clamp(32px, 5vw, 48px)
+      line-height 1.1
+      letter-spacing -1.4px
+  &__user
+    margin 0
+    max-width 100%
+    overflow-wrap anywhere
+    color var(--color-muted)
+    font-size 14px
+
+.admin-tabs
+  display flex
+  flex-wrap wrap
+  gap 8px
+  margin-bottom 18px
+  button
+    padding 8px 16px
+    min-height 42px
+    border 1px solid var(--color-line)
+    border-radius 50px
+    background var(--color-paper)
+    color inherit
+    font inherit
+    cursor pointer
+    &[aria-current='page']
+      background var(--color-ink)
+      color var(--color-paper)
+
+.admin-panel
+  min-width 0
+  background var(--color-paper)
+  border 1px solid var(--color-line)
+  border-radius 20px
+  &__bar
+    display flex
+    align-items center
+    padding 14px 16px
+    +min(mobile)
+      padding 16px 24px
+  &__empty
+    margin 0
+    padding 16px
+    color var(--color-muted)
+    &:empty
+      display none
+
+.admin-table-wrap
+  overflow-x auto
+
+.admin-table
+  width 100%
+  border-collapse collapse
+  text-align left
+  font-size 14px
+  th, td
+    padding 12px 8px
+    border-bottom 1px solid var(--color-line)
+    overflow-wrap anywhere
+    +min(mobile)
+      padding 14px 24px
+  th
+    font-weight 600
+    color var(--color-muted)
+  tbody tr:last-child td
+    border-bottom 0
+  .--wide
+    display none
+    +min(mobile)
+      display table-cell
+  &__primary
+    padding 0
+    border 0
+    background none
+    color inherit
+    font inherit
+    font-weight 700
+    text-align left
+    cursor pointer
+    &:hover
+      text-decoration underline
+      text-underline-offset 3px
+  &__secondary
+    display block
+    color var(--color-muted)
+    font-size 12px
+
+.admin-badge
+  display inline-block
+  border-radius 40px
+  padding 4px 8px
+  font-size 12px
+  font-weight 600
+  background var(--color-admin-background)
+  &[data-status='placed']
+    background var(--color-admin-new)
+  &[data-status='processing']
+    background var(--color-admin-processing)
+  &[data-status='shipped']
+    background var(--color-admin-shipped)
+  &[data-status='delivered']
+    background var(--color-admin-delivered)
+  &[data-status='cancelled']
+    background var(--color-admin-cancelled)
+
+.admin-pagination
+  display flex
+  justify-content space-between
+  align-items center
+  gap 8px
+  padding 14px 16px
+  border-top 1px solid var(--color-line)
+  span
+    font-size 14px
+
+.admin-dialog
+  color var(--color-ink)
+  width calc(100% - 24px)
+  max-width 680px
+  max-height calc(100dvh - 30px)
+  padding 0
+  border 1px solid var(--color-line)
+  border-radius 20px
+  background var(--color-paper)
+  &::backdrop
+    background var(--color-backdrop)
+  &__close
+    display grid
+    place-items center
+    width 36px
+    height 36px
+    padding 0
+    border 0
+    border-radius 50%
+    background transparent
+    color inherit
+    cursor pointer
+    &:hover
+      background var(--color-admin-background)
+    svg
+      width 20px
+      height 20px
+  &__surface
+    padding 16px
+    +min(mobile)
+      padding 24px
+  &__header
+    display flex
+    align-items center
+    justify-content space-between
+    gap 12px
+    margin-bottom 18px
+    h2
+      margin 0
+      overflow-wrap anywhere
+      font-size clamp(22px, 4vw, 30px)
+      line-height 1.18
+
+.admin-dialog:has([data-product-form])
+  max-width 900px
+  .admin-dialog__header
+    position sticky
+    top 0
+    z-index 4
+    padding-block 10px
+    background var(--color-paper)
+
+.admin-color-choices
+  display flex
+  flex-wrap wrap
+  gap 8px
+  margin 12px 0 18px
+
+.admin-color-choice
+  display inline-flex
+  align-items center
+  gap 6px
+  border 1px solid var(--color-line)
+  border-radius 50px
+  padding 7px 10px
+  cursor pointer
+  &:has(input:checked)
+    background var(--color-admin-background)
+    border-color var(--color-ink)
+  input
+    accent-color var(--color-ink)
+  &__swatch
+    width 16px
+    height 16px
+    flex none
+    border 1px solid var(--color-line)
+    border-radius 50%
+    background var(--swatch)
+
+.admin-color-groups
+  display grid
+  gap 14px
+
+.admin-color-group
+  min-width 0
+  padding 14px
+  border 1px solid var(--color-line)
+  border-radius 16px
+  +min(mobile)
+    padding 20px
+  h4, h5
+    margin 0 0 12px
+    font-size 17px
+
+.admin-size-grid
+  border 0
+  padding 0
+  margin 0 0 20px
+  min-width 0
+  legend
+    margin-bottom 8px
+    color var(--color-muted)
+    font-size 14px
+  > div
+    display grid
+    grid-template-columns repeat(2, minmax(0, 1fr))
+    gap 8px
+    +min(mobile)
+      grid-template-columns repeat(3, minmax(0, 1fr))
+
+.admin-size-row
+  display grid
+  grid-template-columns auto minmax(0, 1fr)
+  align-items center
+  gap 4px
+  min-width 0
+  &__choice
+    display flex
+    align-items center
+    gap 3px
+    cursor pointer
+  input[type='checkbox']
+    accent-color var(--color-ink)
+  input[type='number']
+    min-width 0
+    width 100%
+    padding 8px 5px
+    border 1px solid var(--color-line)
+    border-radius 8px
+    font inherit
+    &:disabled
+      opacity .4
+      background var(--color-admin-background)
+
+.admin-photo-grid
+  display grid
+  grid-template-columns repeat(2, minmax(0, 1fr))
+  gap 10px
+  margin 12px 0
+  +min(mobile)
+    grid-template-columns repeat(3, minmax(0, 1fr))
+
+.admin-photo
+  min-width 0
+  border 1px solid var(--color-line)
+  border-radius 12px
+  overflow hidden
+  img
+    display block
+    width 100%
+    aspect-ratio 4 / 3
+    object-fit contain
+    background var(--color-admin-background)
+  &__actions
+    display flex
+    flex-wrap wrap
+    align-items center
+    justify-content space-between
+    gap 4px
+    padding 8px
+    font-size 12px
+  &__action
+    border 0
+    padding 2px
+    background transparent
+    font inherit
+    color var(--color-muted)
+    cursor pointer
+    text-decoration underline
+
+.admin-photo-editor
+  &__upload
+    position relative
+    display inline-flex
+    flex-wrap wrap
+    align-items center
+    gap 8px 12px
+    cursor pointer
+    color var(--color-muted)
+    font-size 13px
+    input
+      position absolute
+      width 1px
+      height 1px
+      opacity 0
+      overflow hidden
+    &:focus-within .admin-button
+      outline 2px solid var(--color-ink)
+      outline-offset 2px
+    &:hover .admin-button
+      background var(--color-admin-background)
+    &:has(input:disabled)
+      opacity .55
+      cursor default
+
+.admin-product-actions
+  position sticky
+  bottom 0
+  z-index 3
+  display flex
+  flex-wrap wrap
+  gap 10px
+  align-items center
+  background var(--color-paper)
+  padding-block 10px
+  > .admin-message
+    flex-basis 100%
+    margin 0
+  .--danger
+    color var(--color-admin-error)
+
+.admin-contact-message, .admin-contact-reference
+  white-space pre-wrap
+  overflow-wrap anywhere
+
+html:has(.admin-dialog[open])
+  overflow hidden
+
+.admin-fields, .admin-detail-grid
+  display grid
+  grid-template-columns repeat(2, minmax(0, 1fr))
+  gap 12px
+  .--full
+    grid-column 1 / -1
+
+.admin-detail-grid
+  margin 0
+  &__label
+    color var(--color-muted)
+    font-size 13px
+  p
+    margin 3px 0 0
+    overflow-wrap anywhere
+
+.admin-editor-section
+  display grid
+  gap 12px
+  border-top 1px solid var(--color-line)
+  margin-top 18px
+  padding-top 16px
+  h3
+    margin 0
+    font-size 19px
+  .admin-button
+    justify-self start
+
+.admin-order
+  &__items
+    padding 0
+    margin 0
+    list-style none
+  &__amounts
+    p
+      display flex
+      justify-content space-between
+      gap 10px
+      margin 4px 0
+      &.--total
+        border-top 1px solid var(--color-line)
+        padding-top 8px
+
+.admin-line
+  display grid
+  grid-template-columns minmax(0, 1fr) auto
+  gap 8px
+  border-bottom 1px solid var(--color-line)
+  padding 8px 0
+  overflow-wrap anywhere
+  small
+    display block
+    margin-top 2px
+    color var(--color-muted)
+
+.admin-variants
+  display grid
+  gap 8px
+  &__row
+    display grid
+    grid-template-columns minmax(0, 1fr) minmax(74px, 100px)
+    gap 10px
+    align-items center
+    font-weight 600
+    overflow-wrap anywhere
+    small
+      display block
+      font-weight 400
+      color var(--color-muted)
